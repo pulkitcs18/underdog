@@ -25,8 +25,10 @@ app.post('/api/bet', async (req, res) => {
   try {
     const page = await getUnderdogPage();
     await placeBet(page, { eventName, marketTitle, optionId });
+    console.log(`[bet] OK ${eventName} | ${marketTitle} | option ${optionId}`);
     res.json({ ok: true });
   } catch (err) {
+    console.error(`[bet] FAILED ${eventName} | ${marketTitle} | option ${optionId}\n  ${err.message}`);
     res.status(500).json({ ok: false, error: err.message });
   }
 });
