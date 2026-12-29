@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Underdog Autoslip</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Underdog Autoslip</div>
+    <button id="refreshBtn" class="refresh-btn" aria-label="Refresh board">&#8635;</button>
+  </header>
+
+  <main id="app">
+    <section id="gameScreen">
+      <h2 class="section-title">Pick a game</h2>
+      <div id="gameList" class="game-list"></div>
+    </section>
+
+    <section id="marketScreen" hidden>
+      <div class="screen-header">
+        <button class="back-btn" data-back="games">&larr;</button>
+        <div class="screen-title" id="activeGameTitle"></div>
+      </div>
+      <div id="marketTabs" class="market-tabs"></div>
+      <div id="playerList" class="player-list"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
