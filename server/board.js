@@ -9,46 +9,60 @@
 const PRODUCT_EXPERIENCE_ID = process.env.UD_PRODUCT_EXPERIENCE_ID || '018e1234-5678-9abc-def0-123456789002';
 const STATE_CONFIG_ID = process.env.UD_STATE_CONFIG_ID || '064b45e4-1d17-4a99-b421-bef3efa3b27c';
 
-// The sport-wide call only returns a sparse "lobby preview" (a couple of
-// lines per game) — confirmed live: 8 games, 20 lines, almost all Points.
-// It's used here only to discover today's games/match_ids.
-const SPORT_BOARD_URL =
-  'https://api.underdogfantasy.com/v1/lobbies/content/lines' +
-  '?include_live=true' +
-  '&product=fantasy' +
-  `&product_experience_id=${PRODUCT_EXPERIENCE_ID}` +
-  '&show_mass_option_markets=false' +
-  '&sport_id=NBA' +
-  `&state_config_id=${STATE_CONFIG_ID}`;
+// Confirmed live (2026-12-30): neither the bare sport-wide call nor a single
+// match_id-scoped call return the FULL market set — both only return a
+// sparse "preview" slice (e.g. 2-5 players per market). The real site's own
+// client fetches each market tab as its own request, scoped by a `filter_id`
+// — and critically, that filter_id is a STABLE, SPORT-WIDE market-type id,
+// not specific to one game: the same filter_id + `sport_id=NBA` (no
+// match_id) returns that one market for every game at once. So full
+// coverage means one request per known market filter, not per game.
+//
+// This list was built by clicking every market tab once on a real logged-in
+// session and reading back each filter_id's own `appearance_stat.stat`/
+// `display_stat` from its response — not guessed. If Underdog adds a new
+// market tab later, it just won't appear here until re-captured the same way.
+const MARKET_FILTERS = [
+  { filterId: '8d718cf2-1487-401e-88f7-f9f799e85871', title: 'Points' },
+  { filterId: '0d33e7f2-6601-486b-9f9e-cbe268d8fc88', title: 'Rebounds' },
+  { filterId: 'e3bc1aaa-7964-4a84-bcfa-2d92a4d477a2', title: 'Assists' },
+  { filterId: '4295c94a-3110-417e-953f-a4f3ed0dd18b', title: '3-Pointers Made' },
+  { filterId: 'acc77cd9-21c3-4763-8109-181edd441f47', title: 'Steals' },
+  { filterId: '8476240a-e58b-4744-aabb-f9c5e956f150', title: 'Blocks' },
+  { filterId: '2eaf3415-32f1-4ffe-9bb1-e49cea27af8d', title: 'Blocks + Steals' },
+  { filterId: '75c81a08-bed1-4847-8d29-9669665986c3', title: 'To Record a Double Double' },
+  { filterId: '590e7c83-99fc-419f-bdd8-78bb0a691f8b', title: 'Combo Picks' }, // Pts + Rebs + Asts
+  { filterId: 'e5346095-1c5e-40f0-bb31-95181490038d', title: 'Combo Picks' }, // Rebounds + Assists
+  { filterId: 'cd25de54-fbb4-4111-85ac-60a347a8728f', title: 'Combo Picks' }, // Points + Rebounds
+  { filterId: '80eee07b-f568-4dad-81f6-b05e42aae24e', title: 'Combo Picks' }, // Points + Assists
+];
 
-// Scoping the same endpoint to one match_id returns the FULL market set for
-// that game (Points, Rebounds, Assists, 3PM, combos) — confirmed live: one
-// game alone returned as many lines as the entire sport-wide call. So full
-// board coverage means one call per game, merged together.
-function matchLinesUrl(matchId) {
+function filterLinesUrl(filterId) {
   return (
     'https://api.underdogfantasy.com/v1/lobbies/content/lines' +
-    '?include_live=true' +
-    `&match_id=${matchId}` +
-    '&match_type=Game' +
+    `?filter_id=${filterId}` +
+    '&filter_type=PickemStat' +
+    '&include_live=true' +
+    '&include_stat_averages=true' +
     '&product=fantasy' +
     `&product_experience_id=${PRODUCT_EXPERIENCE_ID}` +
     '&show_mass_option_markets=false' +
+    '&sport_id=NBA' +
     `&state_config_id=${STATE_CONFIG_ID}`
   );
 }
 
-// Market tab titles, keyed by the API's `appearance_stat.stat` value.
-// Extend this as you confirm more tab titles from the real site.
+// Fallback label for a stat we haven't captured a filter_id for yet — keeps
+// normalizeBoard from ever silently dropping a row it doesn't recognize.
 const MARKET_TITLES = {
   points: 'Points',
   rebounds: 'Rebounds',
   assists: 'Assists',
-  three_pointers_made: '3-Pointers Made', // kept in case Underdog uses this key elsewhere
-  three_points_made: '3-Pointers Made', // confirmed live key (2026-12-29)
+  three_points_made: '3-Pointers Made',
   steals: 'Steals',
   blocks: 'Blocks',
-  blocks_steals: 'Blocks + Steals',
+  blks_stls: 'Blocks + Steals',
+  double_doubles: 'To Record a Double Double',
   pts_rebs_asts: 'Combo Picks',
   pts_rebs: 'Combo Picks',
   pts_asts: 'Combo Picks',
@@ -56,36 +70,21 @@ const MARKET_TITLES = {
 };
 
 async function fetchRawBoard() {
-  const sportRes = await fetch(SPORT_BOARD_URL);
-  if (!sportRes.ok) {
-    throw new Error(`sport board fetch failed: ${sportRes.status}`);
-  }
-  const sportData = await sportRes.json();
-  const games = sportData.games || {};
-  const matchIds = [...new Set(Object.values(games).map((g) => g.id))];
+  const merged = { games: {}, over_under_lines: {}, players: {}, teams: {} };
 
-  const merged = {
-    games: { ...games },
-    over_under_lines: {},
-    players: { ...(sportData.players || {}) },
-    teams: { ...(sportData.teams || {}) },
-  };
-
-  // Sequential, not parallel: today's slate is ~8-15 games, and pacing these
-  // one at a time (rather than firing them all at once every poll cycle)
-  // keeps this from looking like a burst-scraping pattern against Underdog's
-  // own API.
-  for (const matchId of matchIds) {
+  // Sequential, not parallel: 12 requests per cycle either way, but pacing
+  // them avoids a 12-wide burst against Underdog's own API every cycle.
+  for (const { filterId } of MARKET_FILTERS) {
     try {
-      const res = await fetch(matchLinesUrl(matchId));
-      if (!res.ok) continue; // skip this one game for this cycle, keep the rest
+      const res = await fetch(filterLinesUrl(filterId));
+      if (!res.ok) continue; // skip this one market for this cycle, keep the rest
       const data = await res.json();
       Object.assign(merged.over_under_lines, data.over_under_lines || {});
       Object.assign(merged.players, data.players || {});
       Object.assign(merged.teams, data.teams || {});
       if (data.games) Object.assign(merged.games, data.games);
     } catch {
-      // network blip on one game — keep going, don't fail the whole poll
+      // network blip on one market — keep going, don't fail the whole poll
     }
   }
 
