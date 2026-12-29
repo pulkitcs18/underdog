@@ -1,5 +1,9 @@
 const { fetchRawBoard, normalizeBoard } = require('./board');
 
+// A full cycle is now ~8-15 sequential requests (one per game, to get full
+// market coverage — see board.js), not one. The `refreshing` guard below
+// means a slow cycle just skips ticks rather than overlapping, so this
+// interval is really a minimum gap between cycles, not a guaranteed cadence.
 const REFRESH_INTERVAL_MS = 1500;
 
 let cachedBoard = null;

@@ -1,4 +1,4 @@
-// Confirmed live (2026-12-29): this endpoint returns the full NBA board with
+// Confirmed live (2026-12-29): these endpoints return real board data with
 // no auth/device headers needed when called directly (outside the browser) —
 // CORS only restricts in-page `fetch`, not a server-side request, so board
 // reads never need to touch the user's live Chrome tab at all. This also
@@ -6,14 +6,37 @@
 // product_experience_id / state_config_id are fixed config values captured
 // from a real session; override via env vars if Underdog ever changes them
 // or if this is run from a different jurisdiction.
-const BOARD_URL =
+const PRODUCT_EXPERIENCE_ID = process.env.UD_PRODUCT_EXPERIENCE_ID || '018e1234-5678-9abc-def0-123456789002';
+const STATE_CONFIG_ID = process.env.UD_STATE_CONFIG_ID || '064b45e4-1d17-4a99-b421-bef3efa3b27c';
+
+// The sport-wide call only returns a sparse "lobby preview" (a couple of
+// lines per game) — confirmed live: 8 games, 20 lines, almost all Points.
+// It's used here only to discover today's games/match_ids.
+const SPORT_BOARD_URL =
   'https://api.underdogfantasy.com/v1/lobbies/content/lines' +
   '?include_live=true' +
   '&product=fantasy' +
-  `&product_experience_id=${process.env.UD_PRODUCT_EXPERIENCE_ID || '018e1234-5678-9abc-def0-123456789002'}` +
+  `&product_experience_id=${PRODUCT_EXPERIENCE_ID}` +
   '&show_mass_option_markets=false' +
   '&sport_id=NBA' +
-  `&state_config_id=${process.env.UD_STATE_CONFIG_ID || '064b45e4-1d17-4a99-b421-bef3efa3b27c'}`;
+  `&state_config_id=${STATE_CONFIG_ID}`;
+
+// Scoping the same endpoint to one match_id returns the FULL market set for
+// that game (Points, Rebounds, Assists, 3PM, combos) — confirmed live: one
+// game alone returned as many lines as the entire sport-wide call. So full
+// board coverage means one call per game, merged together.
+function matchLinesUrl(matchId) {
+  return (
+    'https://api.underdogfantasy.com/v1/lobbies/content/lines' +
+    '?include_live=true' +
+    `&match_id=${matchId}` +
+    '&match_type=Game' +
+    '&product=fantasy' +
+    `&product_experience_id=${PRODUCT_EXPERIENCE_ID}` +
+    '&show_mass_option_markets=false' +
+    `&state_config_id=${STATE_CONFIG_ID}`
+  );
+}
 
 // Market tab titles, keyed by the API's `appearance_stat.stat` value.
 // Extend this as you confirm more tab titles from the real site.
@@ -21,7 +44,8 @@ const MARKET_TITLES = {
   points: 'Points',
   rebounds: 'Rebounds',
   assists: 'Assists',
-  three_pointers_made: '3-Pointers Made',
+  three_pointers_made: '3-Pointers Made', // kept in case Underdog uses this key elsewhere
+  three_points_made: '3-Pointers Made', // confirmed live key (2026-12-29)
   steals: 'Steals',
   blocks: 'Blocks',
   blocks_steals: 'Blocks + Steals',
@@ -32,11 +56,40 @@ const MARKET_TITLES = {
 };
 
 async function fetchRawBoard() {
-  const res = await fetch(BOARD_URL);
-  if (!res.ok) {
-    throw new Error(`board fetch failed: ${res.status}`);
+  const sportRes = await fetch(SPORT_BOARD_URL);
+  if (!sportRes.ok) {
+    throw new Error(`sport board fetch failed: ${sportRes.status}`);
   }
-  return res.json();
+  const sportData = await sportRes.json();
+  const games = sportData.games || {};
+  const matchIds = [...new Set(Object.values(games).map((g) => g.id))];
+
+  const merged = {
+    games: { ...games },
+    over_under_lines: {},
+    players: { ...(sportData.players || {}) },
+    teams: { ...(sportData.teams || {}) },
+  };
+
+  // Sequential, not parallel: today's slate is ~8-15 games, and pacing these
+  // one at a time (rather than firing them all at once every poll cycle)
+  // keeps this from looking like a burst-scraping pattern against Underdog's
+  // own API.
+  for (const matchId of matchIds) {
+    try {
+      const res = await fetch(matchLinesUrl(matchId));
+      if (!res.ok) continue; // skip this one game for this cycle, keep the rest
+      const data = await res.json();
+      Object.assign(merged.over_under_lines, data.over_under_lines || {});
+      Object.assign(merged.players, data.players || {});
+      Object.assign(merged.teams, data.teams || {});
+      if (data.games) Object.assign(merged.games, data.games);
+    } catch {
+      // network blip on one game — keep going, don't fail the whole poll
+    }
+  }
+
+  return merged;
 }
 
 // Shapes the raw API payload into: games -> markets -> players, with every

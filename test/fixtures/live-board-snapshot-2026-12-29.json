@@ -1,0 +1,2862 @@
+{
+  "games": [
+    {
+      "gameId": 212340,
+      "eventName": "CHI @ ATL",
+      "fullTitle": "Chicago Bulls @ Atlanta Hawks",
+      "startsAt": "Tue 07:00pm",
+      "markets": {
+        "Points": [
+          {
+            "appearanceId": "257482b5-319e-42fd-a303-06f44291a0a1",
+            "overUnderLineId": "2d14bf9b-ccfb-4908-a57f-d8e3d3cd8eef",
+            "player": "Tre Jones",
+            "statDisplay": "Points",
+            "lineValue": "11.5",
+            "over": {
+              "optionId": "e7fbe9c5-41da-4a63-b82d-ac8827454de3",
+              "multiplier": "1.0",
+              "americanPrice": "-121"
+            },
+            "under": {
+              "optionId": "6390e31c-d3f4-42c1-8fa4-d10c7a92dfc1",
+              "multiplier": "1.0",
+              "americanPrice": "-103"
+            }
+          },
+          {
+            "appearanceId": "bb9ef59e-4083-4612-9830-2f0f81b15bdc",
+            "overUnderLineId": "7de53cf0-e1ff-4856-aa2e-b0bd07b365bc",
+            "player": "Nickeil Alexander-Walker",
+            "statDisplay": "Points",
+            "lineValue": "22.5",
+            "over": {
+              "optionId": "3ef1bc26-5d62-4f6c-830d-58aa841addf7",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            },
+            "under": {
+              "optionId": "d5ba9f13-4452-4705-9c77-be25cd30edfd",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            }
+          },
+          {
+            "appearanceId": "a708e9b1-fe52-4f51-a2e4-d2528a112b08",
+            "overUnderLineId": "83ef854a-a405-48de-a468-7453697497cf",
+            "player": "Kingston Flemings",
+            "statDisplay": "Points",
+            "lineValue": "11.5",
+            "over": {
+              "optionId": "ed59437e-c548-421e-9deb-426571d363b3",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            },
+            "under": {
+              "optionId": "a2dcb366-5923-41bc-8e6f-9b8d61a9c4a2",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            }
+          },
+          {
+            "appearanceId": "f426ce42-dbb0-45b4-b848-ac112f0d98a7",
+            "overUnderLineId": "142b55ee-4a0c-4341-b893-47dcdbae5603",
+            "player": "Onyeka Okongwu",
+            "statDisplay": "Points",
+            "lineValue": "16.5",
+            "over": {
+              "optionId": "2d87e87d-cbc2-4cd8-ba60-1b4199170ca1",
+              "multiplier": "1.04",
+              "americanPrice": "+100"
+            },
+            "under": {
+              "optionId": "e5bd1d78-9ff7-4402-9569-746f7663706b",
+              "multiplier": "0.95",
+              "americanPrice": "-122"
+            }
+          },
+          {
+            "appearanceId": "ac75794d-034e-42f2-86f6-dae870158560",
+            "overUnderLineId": "0b616dff-4254-4aaf-9c76-2c89e926eee4",
+            "player": "Caleb Wilson",
+            "statDisplay": "Points",
+            "lineValue": "12.5",
+            "over": {
+              "optionId": "86c75c13-55e2-41c7-91e9-5108b1b7ee59",
+              "multiplier": "0.91",
+              "americanPrice": "-127"
+            },
+            "under": {
+              "optionId": "33466c15-c8a3-47ed-9d49-fcf47fb7599b",
+              "multiplier": "1.05",
+              "americanPrice": "+104"
+            }
+          },
+          {
+            "appearanceId": "edd7bbcd-9fb3-4fc9-b2d5-12f4bb9833d8",
+            "overUnderLineId": "e26abdcf-99ec-48e8-874d-acc729c9557f",
+            "player": "Norman Powell",
+            "statDisplay": "Points",
+            "lineValue": "20.5",
+            "over": {
+              "optionId": "1bdc401e-8a83-49d8-b2cf-29600b322f82",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            },
+            "under": {
+              "optionId": "2fd3a2c7-4fc6-41b3-a0b1-3c328e5d9568",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            }
+          },
+          {
+            "appearanceId": "ab5e1f46-e7c4-4149-898c-5910b6a57157",
+            "overUnderLineId": "c7a47162-5e4a-47e3-852f-a1f653523917",
+            "player": "Matas Buzelis",
+            "statDisplay": "Points",
+            "lineValue": "14.5",
+            "over": {
+              "optionId": "964bf581-0a8f-48cb-bb7c-394e27da2f2f",
+              "multiplier": "1.05",
+              "americanPrice": "+103"
+            },
+            "under": {
+              "optionId": "9dc2987e-57c5-4dbe-bc25-33370405fd9b",
+              "multiplier": "0.91",
+              "americanPrice": "-127"
+            }
+          },
+          {
+            "appearanceId": "ebfdbf2d-4180-4b33-9939-0ba95f0c9aae",
+            "overUnderLineId": "1ce66726-b839-42dd-a35a-0cc58033eba9",
+            "player": "CJ McCollum",
+            "statDisplay": "Points",
+            "lineValue": "11.5",
+            "over": {
+              "optionId": "dc444467-8699-4e8f-b4b6-dcc09d584c4d",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            },
+            "under": {
+              "optionId": "cbfee6c4-2fb7-497d-8cec-87e62fb59a5d",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            }
+          },
+          {
+            "appearanceId": "4f011826-d5c0-41a7-bbc7-d22a765314ec",
+            "overUnderLineId": "8d675d9c-9330-4924-ac42-800baab70b7f",
+            "player": "Dyson Daniels",
+            "statDisplay": "Points",
+            "lineValue": "10.5",
+            "over": {
+              "optionId": "88de1269-6271-438d-9545-109ef6319b9f",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            },
+            "under": {
+              "optionId": "3604f022-6ff2-47d9-b309-36a12932494c",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            }
+          }
+        ],
+        "Combo Picks": [
+          {
+            "appearanceId": "257482b5-319e-42fd-a303-06f44291a0a1",
+            "overUnderLineId": "e3b343a1-2d97-4c09-8445-9d0ec7c7c6aa",
+            "player": "Tre Jones",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "19.5",
+            "over": {
+              "optionId": "23b994f7-e898-4054-b196-2f8be86a48b2",
+              "multiplier": "1.0",
+              "americanPrice": "-107"
+            },
+            "under": {
+              "optionId": "2616412d-2a01-45d9-9bd2-92dc24e37c41",
+              "multiplier": "1.0",
+              "americanPrice": "-115"
+            }
+          },
+          {
+            "appearanceId": "bb9ef59e-4083-4612-9830-2f0f81b15bdc",
+            "overUnderLineId": "c583df92-67d4-462e-ac0e-8b1646086761",
+            "player": "Nickeil Alexander-Walker",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "28.5",
+            "over": {
+              "optionId": "8fcf8e8f-6c7b-4869-add7-e3b59b453ccb",
+              "multiplier": "1.0",
+              "americanPrice": "-114"
+            },
+            "under": {
+              "optionId": "4d5f0d6c-55e9-4224-b8d1-be943528bcc1",
+              "multiplier": "1.0",
+              "americanPrice": "-108"
+            }
+          },
+          {
+            "appearanceId": "257482b5-319e-42fd-a303-06f44291a0a1",
+            "overUnderLineId": "21be1582-ad43-4cf2-8ba5-a52369db97bf",
+            "player": "Tre Jones",
+            "statDisplay": "Points + Rebounds",
+            "lineValue": "14.5",
+            "over": {
+              "optionId": "5fc0ea21-256d-4fa9-80cd-7bb2631a3528",
+              "multiplier": "1.0",
+              "americanPrice": "-106"
+            },
+            "under": {
+              "optionId": "acb841dd-7346-4e85-ae8d-5cabc8d1510d",
+              "multiplier": "1.0",
+              "americanPrice": "-117"
+            }
+          },
+          {
+            "appearanceId": "f426ce42-dbb0-45b4-b848-ac112f0d98a7",
+            "overUnderLineId": "ce2fdfc3-9558-4b53-bed4-1ecef8e3a56e",
+            "player": "Onyeka Okongwu",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "27.5",
+            "over": {
+              "optionId": "55784c98-33ba-4cc3-a222-84c4234e151d",
+              "multiplier": "1.0",
+              "americanPrice": "-115"
+            },
+            "under": {
+              "optionId": "652d3443-f287-4b3a-8344-a9ecd28cab25",
+              "multiplier": "1.0",
+              "americanPrice": "-107"
+            }
+          }
+        ],
+        "3-Pointers Made": [
+          {
+            "appearanceId": "f426ce42-dbb0-45b4-b848-ac112f0d98a7",
+            "overUnderLineId": "7abad1ee-ff1d-4840-810e-e072b18f8905",
+            "player": "Onyeka Okongwu",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "1.5",
+            "over": {
+              "optionId": "e56e49de-3dfd-4de6-90d1-807771933022",
+              "multiplier": "0.79",
+              "americanPrice": "-179"
+            },
+            "under": {
+              "optionId": "ebb486fe-ddc1-4b3a-bd43-c1ef1d595c9c",
+              "multiplier": "1.07",
+              "americanPrice": "+145"
+            }
+          },
+          {
+            "appearanceId": "ab5e1f46-e7c4-4149-898c-5910b6a57157",
+            "overUnderLineId": "17321b19-6dc8-44d5-9581-1c3fd975ca98",
+            "player": "Matas Buzelis",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "1.5",
+            "over": {
+              "optionId": "8c428b62-58f3-4937-abcf-bf69b56b68cc",
+              "multiplier": "0.83",
+              "americanPrice": "-157"
+            },
+            "under": {
+              "optionId": "7367b88f-1554-4819-89de-de9ed229d3dd",
+              "multiplier": "1.13",
+              "americanPrice": "+128"
+            }
+          },
+          {
+            "appearanceId": "bb9ef59e-4083-4612-9830-2f0f81b15bdc",
+            "overUnderLineId": "69f7b062-657e-4020-856c-0a14f50cbe12",
+            "player": "Nickeil Alexander-Walker",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "2.5",
+            "over": {
+              "optionId": "5e9a1094-1010-49e5-9b3d-a6bae1b22be2",
+              "multiplier": "0.83",
+              "americanPrice": "-157"
+            },
+            "under": {
+              "optionId": "76e87d85-2393-4687-a411-d4e1dbbbb264",
+              "multiplier": "1.12",
+              "americanPrice": "+127"
+            }
+          }
+        ],
+        "Rebounds": [
+          {
+            "appearanceId": "4f011826-d5c0-41a7-bbc7-d22a765314ec",
+            "overUnderLineId": "1b667466-2055-480b-a9c0-e723def63ef0",
+            "player": "Dyson Daniels",
+            "statDisplay": "Rebounds",
+            "lineValue": "8.5",
+            "over": {
+              "optionId": "4c76ebe8-35a2-44a2-b88a-c803ccee8e2f",
+              "multiplier": "1.1",
+              "americanPrice": "+123"
+            },
+            "under": {
+              "optionId": "a668229c-6166-4d7d-8d94-dc8f1d66a07a",
+              "multiplier": "0.84",
+              "americanPrice": "-152"
+            }
+          },
+          {
+            "appearanceId": "f426ce42-dbb0-45b4-b848-ac112f0d98a7",
+            "overUnderLineId": "d8b1b237-5cec-4c42-b6f9-59547696c12e",
+            "player": "Onyeka Okongwu",
+            "statDisplay": "Rebounds",
+            "lineValue": "8.5",
+            "over": {
+              "optionId": "36ca8a44-b0cd-4510-8af1-0f65f8e64281",
+              "multiplier": "1.11",
+              "americanPrice": "+124"
+            },
+            "under": {
+              "optionId": "5e4187bc-e322-44e1-95a4-c72c9769be95",
+              "multiplier": "0.84",
+              "americanPrice": "-154"
+            }
+          }
+        ],
+        "Assists": [
+          {
+            "appearanceId": "578aefbe-254f-490a-ace1-3f34661e0eb0",
+            "overUnderLineId": "25f2f4ae-4e5e-4e50-a052-749d901ac787",
+            "player": "Josh Giddey",
+            "statDisplay": "Assists",
+            "lineValue": "8.5",
+            "over": {
+              "optionId": "4d68fd5c-7912-45c4-a425-8959d1f772d5",
+              "multiplier": "1.08",
+              "americanPrice": "+108"
+            },
+            "under": {
+              "optionId": "e77400ed-281d-42df-9ca2-b7eacf4f0248",
+              "multiplier": "0.89",
+              "americanPrice": "-132"
+            }
+          },
+          {
+            "appearanceId": "a708e9b1-fe52-4f51-a2e4-d2528a112b08",
+            "overUnderLineId": "94ee3d8d-fe05-473e-9cd1-31c6967b98be",
+            "player": "Kingston Flemings",
+            "statDisplay": "Assists",
+            "lineValue": "5.5",
+            "over": {
+              "optionId": "d231d373-02af-4ee4-b056-fffe02e1f655",
+              "multiplier": "1.0",
+              "americanPrice": "-120"
+            },
+            "under": {
+              "optionId": "811d32d5-e729-4560-8d8e-f5c2907b8f1a",
+              "multiplier": "1.0",
+              "americanPrice": "-104"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "gameId": 212346,
+      "eventName": "HOU @ LAL",
+      "fullTitle": "Houston Rockets @ Los Angeles Lakers",
+      "startsAt": "Tue 10:30pm",
+      "markets": {
+        "Points": [
+          {
+            "appearanceId": "c23d11f9-f54a-4526-b510-c8356dc538f1",
+            "overUnderLineId": "3b79343c-340a-4466-9d3a-7d0ffdee1144",
+            "player": "Alperen Sengun",
+            "statDisplay": "Points",
+            "lineValue": "21.5",
+            "over": {
+              "optionId": "ac4c6931-e103-4af7-aef5-1b252a4ac5fe",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            },
+            "under": {
+              "optionId": "2ca413b7-9179-434c-9eeb-0901995ae6d9",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            }
+          },
+          {
+            "appearanceId": "1e9f8973-c98b-45dc-a350-106d8bb65f2c",
+            "overUnderLineId": "7074efc5-6b75-4f8b-9f9c-e54017c96966",
+            "player": "Luka Doncic",
+            "statDisplay": "Points",
+            "lineValue": "32.5",
+            "over": {
+              "optionId": "df9f424e-f2f7-48a5-94de-184f6d42084f",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            },
+            "under": {
+              "optionId": "f69a58f3-7642-458d-a192-cdd7636293c8",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            }
+          },
+          {
+            "appearanceId": "0aea12ea-2738-4778-9728-667c869409b7",
+            "overUnderLineId": "d82a542a-cb56-4d19-b8ca-40117216d09f",
+            "player": "Kevin Durant",
+            "statDisplay": "Points",
+            "lineValue": "20.5",
+            "over": {
+              "optionId": "33d8ad46-fa19-4730-b327-f521ea98b95b",
+              "multiplier": "1.0",
+              "americanPrice": "-108"
+            },
+            "under": {
+              "optionId": "9cd860fd-d612-406c-9f2f-5fc811ed4b06",
+              "multiplier": "1.0",
+              "americanPrice": "-114"
+            }
+          },
+          {
+            "appearanceId": "d0758cd3-fa73-4b6a-806d-371edf99270e",
+            "overUnderLineId": "4b16caa5-99a5-4320-aef2-c9bf485c0f7e",
+            "player": "Tari Eason",
+            "statDisplay": "Points",
+            "lineValue": "9.5",
+            "over": {
+              "optionId": "f3c2d763-69ed-4136-ae7f-a511fee642f9",
+              "multiplier": "1.0",
+              "americanPrice": "-106"
+            },
+            "under": {
+              "optionId": "4ac9a7b8-ff4b-4b8f-95d7-799699b541c0",
+              "multiplier": "1.0",
+              "americanPrice": "-117"
+            }
+          },
+          {
+            "appearanceId": "70ae3bde-8386-4ce9-ae05-44e79d373abb",
+            "overUnderLineId": "27309844-1d67-4158-a88b-08d30491c9be",
+            "player": "Austin Reaves",
+            "statDisplay": "Points",
+            "lineValue": "24.5",
+            "over": {
+              "optionId": "4354d2b9-ba42-4cb4-b28f-4d4d7c92c0d4",
+              "multiplier": "1.0",
+              "americanPrice": "-118"
+            },
+            "under": {
+              "optionId": "2f78b095-97ea-46e3-87cb-0d31355403f0",
+              "multiplier": "1.0",
+              "americanPrice": "-105"
+            }
+          },
+          {
+            "appearanceId": "9941e731-0356-4842-8bda-878ff121d02c",
+            "overUnderLineId": "67bf583b-4095-4919-b9a8-93ad97e4a0ec",
+            "player": "Amen Thompson",
+            "statDisplay": "Points",
+            "lineValue": "15.5",
+            "over": {
+              "optionId": "2774edd0-5314-4a53-b36a-e271a4cfe51b",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            },
+            "under": {
+              "optionId": "2dee7554-c3b5-4ff1-a6b5-d79a4ad582d5",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            }
+          },
+          {
+            "appearanceId": "ccae8d16-c5ab-4341-bbe0-cbc246ba268f",
+            "overUnderLineId": "ccbad559-31b3-4619-93ad-4c21101d7602",
+            "player": "Jabari Smith Jr.",
+            "statDisplay": "Points",
+            "lineValue": "13.5",
+            "over": {
+              "optionId": "da0c02ff-03cc-471c-ab7e-6ed6487daedc",
+              "multiplier": "1.05",
+              "americanPrice": "+104"
+            },
+            "under": {
+              "optionId": "c264f03c-045b-4311-b2c3-b3bcbc24b7ae",
+              "multiplier": "0.91",
+              "americanPrice": "-127"
+            }
+          }
+        ],
+        "Combo Picks": [
+          {
+            "appearanceId": "c23d11f9-f54a-4526-b510-c8356dc538f1",
+            "overUnderLineId": "1cc93108-1ed2-4492-894f-4f7b181a61e6",
+            "player": "Alperen Sengun",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "37.5",
+            "over": {
+              "optionId": "b99af79c-5f43-420b-ae49-acef60864dff",
+              "multiplier": "1.0",
+              "americanPrice": "-118"
+            },
+            "under": {
+              "optionId": "8841a79f-5aca-4c2a-9070-148b746f6344",
+              "multiplier": "1.0",
+              "americanPrice": "-104"
+            }
+          },
+          {
+            "appearanceId": "1e9f8973-c98b-45dc-a350-106d8bb65f2c",
+            "overUnderLineId": "25552764-97b4-4616-8c55-50124b047ba8",
+            "player": "Luka Doncic",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "45.5",
+            "over": {
+              "optionId": "a5bd6e1e-1a12-4b9a-bfdc-9b169cef606e",
+              "multiplier": "1.0",
+              "americanPrice": "-118"
+            },
+            "under": {
+              "optionId": "2a844287-5189-4084-9a1c-7bb1486ebb2f",
+              "multiplier": "1.0",
+              "americanPrice": "-105"
+            }
+          },
+          {
+            "appearanceId": "ccae8d16-c5ab-4341-bbe0-cbc246ba268f",
+            "overUnderLineId": "d28d6777-2f8d-49d1-a92e-7c1516f9b086",
+            "player": "Jabari Smith Jr.",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "18.5",
+            "over": {
+              "optionId": "5677353a-80b7-4698-8522-4960afa0de78",
+              "multiplier": "1.0",
+              "americanPrice": "-120"
+            },
+            "under": {
+              "optionId": "30a2d71f-93e7-4ffb-9e61-4b839ac6f8a6",
+              "multiplier": "1.0",
+              "americanPrice": "-104"
+            }
+          },
+          {
+            "appearanceId": "0aea12ea-2738-4778-9728-667c869409b7",
+            "overUnderLineId": "4ab6670c-6847-45cf-a3ee-9599b2b4644b",
+            "player": "Kevin Durant",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "28.5",
+            "over": {
+              "optionId": "f3acd5a1-52e1-41dd-8e8d-ef8ae89190f8",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            },
+            "under": {
+              "optionId": "938a39e0-ec6e-4c7d-96ac-8c0cb5bd01eb",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            }
+          },
+          {
+            "appearanceId": "9941e731-0356-4842-8bda-878ff121d02c",
+            "overUnderLineId": "88987b1c-9dd4-4202-870b-dba5b93ead4c",
+            "player": "Amen Thompson",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "24.5",
+            "over": {
+              "optionId": "9dca9897-33ef-43a4-b3ac-3770a9398d45",
+              "multiplier": "1.0",
+              "americanPrice": "-102"
+            },
+            "under": {
+              "optionId": "6d7d5bd6-de7a-4555-bf89-69b148416836",
+              "multiplier": "1.0",
+              "americanPrice": "-122"
+            }
+          },
+          {
+            "appearanceId": "70ae3bde-8386-4ce9-ae05-44e79d373abb",
+            "overUnderLineId": "57d3bfa8-955f-4c59-8db5-49ddd9268fd6",
+            "player": "Austin Reaves",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "35.5",
+            "over": {
+              "optionId": "4dfff1c7-98cf-4025-95fd-980fba278cf7",
+              "multiplier": "1.0",
+              "americanPrice": "-106"
+            },
+            "under": {
+              "optionId": "5a8ce10d-27d8-4979-b8fe-6054fca56949",
+              "multiplier": "1.0",
+              "americanPrice": "-117"
+            }
+          },
+          {
+            "appearanceId": "d0758cd3-fa73-4b6a-806d-371edf99270e",
+            "overUnderLineId": "198c1b87-6d6a-40be-9cdd-fc909116f03b",
+            "player": "Tari Eason",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "16.5",
+            "over": {
+              "optionId": "78f3a9e7-dfb1-4f7c-add5-2b50c7023b9a",
+              "multiplier": "1.0",
+              "americanPrice": "-120"
+            },
+            "under": {
+              "optionId": "727ba406-1991-424a-9b2b-afc880fe07fe",
+              "multiplier": "1.0",
+              "americanPrice": "-103"
+            }
+          }
+        ],
+        "Rebounds": [
+          {
+            "appearanceId": "ecafd4cf-4d4a-4811-ae4c-6a4623aec4fe",
+            "overUnderLineId": "794ebffc-804f-42c0-a0a2-7e792a67db03",
+            "player": "Walker Kessler",
+            "statDisplay": "Rebounds",
+            "lineValue": "11.5",
+            "over": {
+              "optionId": "23ed8679-6d57-475c-a461-8cb35fbe030a",
+              "multiplier": "1.09",
+              "americanPrice": "+113"
+            },
+            "under": {
+              "optionId": "99b5cb77-eb38-4838-b7b5-aa85024405a9",
+              "multiplier": "0.87",
+              "americanPrice": "-139"
+            }
+          },
+          {
+            "appearanceId": "c23d11f9-f54a-4526-b510-c8356dc538f1",
+            "overUnderLineId": "9c591ffd-c65c-4b77-b16b-7a66858c70da",
+            "player": "Alperen Sengun",
+            "statDisplay": "Rebounds",
+            "lineValue": "8.5",
+            "over": {
+              "optionId": "ddb827b7-a6e0-4089-8623-5cb5f9615b7f",
+              "multiplier": "0.89",
+              "americanPrice": "-132"
+            },
+            "under": {
+              "optionId": "62de9914-43dd-4f38-af28-0b2937151348",
+              "multiplier": "1.08",
+              "americanPrice": "+108"
+            }
+          }
+        ],
+        "3-Pointers Made": [
+          {
+            "appearanceId": "1e9f8973-c98b-45dc-a350-106d8bb65f2c",
+            "overUnderLineId": "057e9862-5205-40be-9479-bc009c6051a6",
+            "player": "Luka Doncic",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "4.5",
+            "over": {
+              "optionId": "c781a160-ff48-4dac-bc3b-b12c28ff89e8",
+              "multiplier": "1.12",
+              "americanPrice": "+119"
+            },
+            "under": {
+              "optionId": "eda71f4c-e624-452e-a435-35bee74f927b",
+              "multiplier": "0.85",
+              "americanPrice": "-145"
+            }
+          },
+          {
+            "appearanceId": "c23d11f9-f54a-4526-b510-c8356dc538f1",
+            "overUnderLineId": "93ed5b9c-8a4b-4c03-a7cb-c04844c67d91",
+            "player": "Alperen Sengun",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "0.5",
+            "over": {
+              "optionId": "dd429f15-0c0b-4fae-8959-5ecf28c65cda",
+              "multiplier": "1.05",
+              "americanPrice": "+103"
+            },
+            "under": {
+              "optionId": "cf86ea68-6d88-4cb2-a5e8-3012164daf45",
+              "multiplier": "0.91",
+              "americanPrice": "-127"
+            }
+          }
+        ],
+        "Assists": [
+          {
+            "appearanceId": "70ae3bde-8386-4ce9-ae05-44e79d373abb",
+            "overUnderLineId": "87938e69-e742-4d13-937b-3b00e7ff6162",
+            "player": "Austin Reaves",
+            "statDisplay": "Assists",
+            "lineValue": "5.5",
+            "over": {
+              "optionId": "d58e9eaf-422a-4d46-aeeb-92fcb02d5c09",
+              "multiplier": "1.0",
+              "americanPrice": "-110"
+            },
+            "under": {
+              "optionId": "4933f7ac-9af6-49b6-8e8a-24519643f004",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            }
+          },
+          {
+            "appearanceId": "1e9f8973-c98b-45dc-a350-106d8bb65f2c",
+            "overUnderLineId": "b44121fe-8555-4d81-a961-71d7aa869bf6",
+            "player": "Luka Doncic",
+            "statDisplay": "Assists",
+            "lineValue": "6.5",
+            "over": {
+              "optionId": "1d3154db-5df0-4220-8675-e54ecc440c0f",
+              "multiplier": "0.89",
+              "americanPrice": "-132"
+            },
+            "under": {
+              "optionId": "06e443e7-b5c0-4dc7-80e4-c89c67e1b1b9",
+              "multiplier": "1.08",
+              "americanPrice": "+108"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "gameId": 212338,
+      "eventName": "LA @ IND",
+      "fullTitle": "Los Angeles Clippers @ Indiana Pacers",
+      "startsAt": "Tue 07:00pm",
+      "markets": {
+        "Points": [
+          {
+            "appearanceId": "98950f6f-8a94-4f57-95c6-b84baccfaf9c",
+            "overUnderLineId": "d7f01e6c-e799-4b92-81d6-8540136c7786",
+            "player": "Brook Lopez",
+            "statDisplay": "Points",
+            "lineValue": "11.5",
+            "over": {
+              "optionId": "42cca5b2-02d3-4a8d-9f74-5adbde5683eb",
+              "multiplier": "1.05",
+              "americanPrice": "+104"
+            },
+            "under": {
+              "optionId": "f2ecbfae-1100-4077-817d-9a929542de24",
+              "multiplier": "0.91",
+              "americanPrice": "-127"
+            }
+          },
+          {
+            "appearanceId": "07f7281d-f57f-4de0-a557-97fefd3c0bc1",
+            "overUnderLineId": "a94dbf6d-fbd5-45bf-8b86-28bd1fa22527",
+            "player": "Aaron Nesmith",
+            "statDisplay": "Points",
+            "lineValue": "15.5",
+            "over": {
+              "optionId": "a51d8805-1978-4cdb-be6a-a52633b4d263",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            },
+            "under": {
+              "optionId": "c9527839-5e4e-48ac-8031-3b0053f681ca",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            }
+          },
+          {
+            "appearanceId": "63fcf271-9497-4e13-ab16-37d9ee43690e",
+            "overUnderLineId": "47749366-b40a-4ac2-b0c4-1634fc9055fe",
+            "player": "Pascal Siakam",
+            "statDisplay": "Points",
+            "lineValue": "22.5",
+            "over": {
+              "optionId": "9dfa340d-d9d7-43e2-8c51-7d50672c3251",
+              "multiplier": "1.0",
+              "americanPrice": "-118"
+            },
+            "under": {
+              "optionId": "f2caae2d-ca65-49f6-983b-bf170bed11e0",
+              "multiplier": "1.0",
+              "americanPrice": "-105"
+            }
+          },
+          {
+            "appearanceId": "ac212455-9602-43e1-810d-fa8408ede9b0",
+            "overUnderLineId": "a807c538-55a7-4341-b812-39c7552c00ea",
+            "player": "Kelly Oubre",
+            "statDisplay": "Points",
+            "lineValue": "14.5",
+            "over": {
+              "optionId": "6d770f53-da9d-4e44-b3ef-bf95ae9eae50",
+              "multiplier": "1.08",
+              "americanPrice": "+109"
+            },
+            "under": {
+              "optionId": "a2ad0c49-4458-4ef6-b74d-f0d352e5dba0",
+              "multiplier": "0.89",
+              "americanPrice": "-134"
+            }
+          },
+          {
+            "appearanceId": "c9730d2a-0841-4719-bace-2b5fed7d3ee0",
+            "overUnderLineId": "310b9fd2-6efd-4a66-aac0-c798eced0177",
+            "player": "Aaron Gordon",
+            "statDisplay": "Points",
+            "lineValue": "14.5",
+            "over": {
+              "optionId": "996fcfb8-252e-4785-851b-7ce3c450c7c4",
+              "multiplier": "1.07",
+              "americanPrice": "+107"
+            },
+            "under": {
+              "optionId": "0d5bd3a6-71f0-4aa6-90f5-a634e5b50971",
+              "multiplier": "0.89",
+              "americanPrice": "-132"
+            }
+          },
+          {
+            "appearanceId": "b34e380c-f560-4517-bdb0-dd252fae6ccb",
+            "overUnderLineId": "1af7e642-dfb4-4b2d-82e1-d3ff7326a02c",
+            "player": "Brandon Ingram",
+            "statDisplay": "Points",
+            "lineValue": "19.5",
+            "over": {
+              "optionId": "a4908879-9750-44a2-9ca5-c5f54fbc9212",
+              "multiplier": "0.94",
+              "americanPrice": "-124"
+            },
+            "under": {
+              "optionId": "54fcc2c7-d452-4ee4-ac88-c19168a97eb4",
+              "multiplier": "1.05",
+              "americanPrice": "+101"
+            }
+          },
+          {
+            "appearanceId": "1e1e2320-c82a-4bf7-a5c2-396124a9b779",
+            "overUnderLineId": "45000207-4a0e-4fbf-aeb4-ed35fd637287",
+            "player": "Ivica Zubac",
+            "statDisplay": "Points",
+            "lineValue": "13.5",
+            "over": {
+              "optionId": "b7c21f5b-b68a-4c69-b3b8-8ccaf6add603",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            },
+            "under": {
+              "optionId": "ec035611-d5aa-45b7-be8b-8493080b5f1d",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            }
+          },
+          {
+            "appearanceId": "4bf04362-e02f-450c-b22f-9f8399836878",
+            "overUnderLineId": "118f0c13-ecdb-46ee-b1c5-0bc6560bec11",
+            "player": "Andrew Nembhard",
+            "statDisplay": "Points",
+            "lineValue": "13.5",
+            "over": {
+              "optionId": "267b539e-a6dc-4af2-8493-be50672dbbe3",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            },
+            "under": {
+              "optionId": "03aa36ef-483a-44e5-8113-b1bbb4540fa4",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            }
+          }
+        ],
+        "Rebounds": [
+          {
+            "appearanceId": "1e1e2320-c82a-4bf7-a5c2-396124a9b779",
+            "overUnderLineId": "5bf2f2f1-1774-4531-819b-5c9dfcf37fb2",
+            "player": "Ivica Zubac",
+            "statDisplay": "Rebounds",
+            "lineValue": "10.5",
+            "over": {
+              "optionId": "1136658b-78a8-4cdd-9772-95b3d3fc0c38",
+              "multiplier": "0.87",
+              "americanPrice": "-139"
+            },
+            "under": {
+              "optionId": "a6735b08-9508-4143-8007-5651964e6c40",
+              "multiplier": "1.09",
+              "americanPrice": "+114"
+            }
+          },
+          {
+            "appearanceId": "c9730d2a-0841-4719-bace-2b5fed7d3ee0",
+            "overUnderLineId": "553d5edf-f232-4ba8-a2c9-1d76e3994b0c",
+            "player": "Aaron Gordon",
+            "statDisplay": "Rebounds",
+            "lineValue": "5.5",
+            "over": {
+              "optionId": "215ea519-2cfa-4171-bb96-83ac7fc7a793",
+              "multiplier": "1.0",
+              "americanPrice": "-108"
+            },
+            "under": {
+              "optionId": "a3411327-2163-4077-a57f-bcfe1ee820f7",
+              "multiplier": "1.0",
+              "americanPrice": "-114"
+            }
+          }
+        ],
+        "3-Pointers Made": [
+          {
+            "appearanceId": "07f7281d-f57f-4de0-a557-97fefd3c0bc1",
+            "overUnderLineId": "86e22dfd-3be5-4ca5-a89b-7b64d4dfacc5",
+            "player": "Aaron Nesmith",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "2.5",
+            "over": {
+              "optionId": "432a3b82-34d8-46c4-b43e-2356baa577e0",
+              "multiplier": "1.09",
+              "americanPrice": "+113"
+            },
+            "under": {
+              "optionId": "44bbb6d4-7e3f-4102-b183-45df8e0c1e8c",
+              "multiplier": "0.87",
+              "americanPrice": "-139"
+            }
+          },
+          {
+            "appearanceId": "98950f6f-8a94-4f57-95c6-b84baccfaf9c",
+            "overUnderLineId": "fb9967fe-2745-4b2a-8f2c-25c9f91ee5f1",
+            "player": "Brook Lopez",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "1.5",
+            "over": {
+              "optionId": "734fb02f-8a7b-4659-8b53-82500f89bdbd",
+              "multiplier": "0.89",
+              "americanPrice": "-134"
+            },
+            "under": {
+              "optionId": "f40b9392-e17b-4b44-9f51-8b85587979c5",
+              "multiplier": "1.08",
+              "americanPrice": "+108"
+            }
+          }
+        ],
+        "To Record a Double Double": [
+          {
+            "appearanceId": "1e1e2320-c82a-4bf7-a5c2-396124a9b779",
+            "overUnderLineId": "6bdb6a85-981c-4c9c-af43-cbebd1c8f306",
+            "player": "Ivica Zubac",
+            "statDisplay": "To Record a Double Double",
+            "lineValue": "0.5",
+            "over": {
+              "optionId": "ebe3b8c4-4421-4cd2-8f1b-702f1aed7674",
+              "multiplier": "0.85",
+              "americanPrice": "-159"
+            },
+            "under": null
+          }
+        ],
+        "Combo Picks": [
+          {
+            "appearanceId": "63fcf271-9497-4e13-ab16-37d9ee43690e",
+            "overUnderLineId": "c594fa15-4abc-40ab-839c-00393ef261f1",
+            "player": "Pascal Siakam",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "31.5",
+            "over": {
+              "optionId": "ce056a0a-2116-4921-96ba-06b10dbf93b8",
+              "multiplier": "1.0",
+              "americanPrice": "-113"
+            },
+            "under": {
+              "optionId": "d63bb15a-88ff-45c1-899e-8ddd3d2ebfb1",
+              "multiplier": "1.0",
+              "americanPrice": "-109"
+            }
+          },
+          {
+            "appearanceId": "b34e380c-f560-4517-bdb0-dd252fae6ccb",
+            "overUnderLineId": "d48b97eb-3c2d-4a00-ac91-ce29593db39c",
+            "player": "Brandon Ingram",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "27.5",
+            "over": {
+              "optionId": "ea63431e-72e6-4deb-bb52-831d2150ec89",
+              "multiplier": "1.0",
+              "americanPrice": "-121"
+            },
+            "under": {
+              "optionId": "d6dd3570-6341-4590-8cb4-cf812c94245c",
+              "multiplier": "1.0",
+              "americanPrice": "-102"
+            }
+          },
+          {
+            "appearanceId": "98950f6f-8a94-4f57-95c6-b84baccfaf9c",
+            "overUnderLineId": "6038d3af-1a84-4632-9e71-65fa4cb1a2d2",
+            "player": "Brook Lopez",
+            "statDisplay": "Points + Assists",
+            "lineValue": "12.5",
+            "over": {
+              "optionId": "05df8b8e-a8df-4250-b572-60c517cb2ccb",
+              "multiplier": "1.0",
+              "americanPrice": "-107"
+            },
+            "under": {
+              "optionId": "7d6a6dd1-c926-4a35-a35e-3b1a23a60f3e",
+              "multiplier": "1.0",
+              "americanPrice": "-115"
+            }
+          },
+          {
+            "appearanceId": "4bf04362-e02f-450c-b22f-9f8399836878",
+            "overUnderLineId": "a23c2a4c-726b-49ad-ab99-b2e448c6da85",
+            "player": "Andrew Nembhard",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "24.5",
+            "over": {
+              "optionId": "e55cc9eb-bc8a-4707-a353-7fd321856712",
+              "multiplier": "1.0",
+              "americanPrice": "-122"
+            },
+            "under": {
+              "optionId": "eeecfe4b-3936-4580-8798-3169041695fc",
+              "multiplier": "1.0",
+              "americanPrice": "+100"
+            }
+          },
+          {
+            "appearanceId": "98950f6f-8a94-4f57-95c6-b84baccfaf9c",
+            "overUnderLineId": "f9233879-e36e-4996-b678-c8253a60947e",
+            "player": "Brook Lopez",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "16.5",
+            "over": {
+              "optionId": "77820057-2c50-4651-b1f6-fd94bac99762",
+              "multiplier": "1.0",
+              "americanPrice": "-114"
+            },
+            "under": {
+              "optionId": "255e0c20-d761-43ed-8cf8-e6c45d821213",
+              "multiplier": "1.0",
+              "americanPrice": "-107"
+            }
+          },
+          {
+            "appearanceId": "07f7281d-f57f-4de0-a557-97fefd3c0bc1",
+            "overUnderLineId": "eca15e02-3701-41d7-a74d-4322ebb7cad0",
+            "player": "Aaron Nesmith",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "22.5",
+            "over": {
+              "optionId": "26ec03ab-3d46-4f5c-b9c9-8c535df530b6",
+              "multiplier": "1.0",
+              "americanPrice": "-108"
+            },
+            "under": {
+              "optionId": "73d85917-3e4a-440c-876d-182c3e6dd88d",
+              "multiplier": "1.0",
+              "americanPrice": "-114"
+            }
+          }
+        ],
+        "Assists": [
+          {
+            "appearanceId": "4bf04362-e02f-450c-b22f-9f8399836878",
+            "overUnderLineId": "01184ba4-d556-4967-9a2b-024c0adfcd81",
+            "player": "Andrew Nembhard",
+            "statDisplay": "Assists",
+            "lineValue": "8.5",
+            "over": {
+              "optionId": "60ea5ee8-3334-4bd4-acdb-b0d4dffcd9aa",
+              "multiplier": "1.11",
+              "americanPrice": "+124"
+            },
+            "under": {
+              "optionId": "96701173-da59-4e1d-a2bd-31aea15fba8e",
+              "multiplier": "0.84",
+              "americanPrice": "-154"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "gameId": 212341,
+      "eventName": "MIA @ DAL",
+      "fullTitle": "Miami Heat @ Dallas Mavericks",
+      "startsAt": "Tue 08:00pm",
+      "markets": {
+        "Points": [
+          {
+            "appearanceId": "b6c254ba-9fc4-4291-ac6d-c8199df56263",
+            "overUnderLineId": "cd1c0447-b504-4aab-b097-f260a4bd1e76",
+            "player": "Cooper Flagg",
+            "statDisplay": "Points",
+            "lineValue": "30.5",
+            "over": {
+              "optionId": "5b2d36d9-7614-43ca-aca3-ab8ef20133fa",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            },
+            "under": {
+              "optionId": "1a1e2840-25f8-4016-97a2-45ab70504a78",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            }
+          },
+          {
+            "appearanceId": "c6b144d2-b419-4793-b515-aede266667be",
+            "overUnderLineId": "4e45eabd-4716-4f77-b503-5746dced6a4e",
+            "player": "Giannis Antetokounmpo",
+            "statDisplay": "Points",
+            "lineValue": "26.5",
+            "over": {
+              "optionId": "c6606b86-e48b-44ef-b8da-281621b2581a",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            },
+            "under": {
+              "optionId": "b5287986-f925-4b3b-875a-c1fdcb8f3862",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            }
+          },
+          {
+            "appearanceId": "c0428da7-9fbf-47da-896e-3dd68a790842",
+            "overUnderLineId": "749cb84a-3d1d-46ac-a056-9f1fb0f3b169",
+            "player": "Bam Adebayo",
+            "statDisplay": "Points",
+            "lineValue": "19.5",
+            "over": {
+              "optionId": "775318d2-57e8-45af-8ffd-0ae63780c9b2",
+              "multiplier": "1.05",
+              "americanPrice": "+103"
+            },
+            "under": {
+              "optionId": "38e7044e-8fc9-4123-bfee-9406b4899de4",
+              "multiplier": "0.91",
+              "americanPrice": "-127"
+            }
+          },
+          {
+            "appearanceId": "8bd5c346-b6dd-4c15-872b-e6703b53e5b5",
+            "overUnderLineId": "fff64836-a5dd-4f0c-8397-fb0a9da49ffb",
+            "player": "Klay Thompson",
+            "statDisplay": "Points",
+            "lineValue": "13.5",
+            "over": {
+              "optionId": "8bc7ad6f-7405-4db0-8709-974b87606006",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            },
+            "under": {
+              "optionId": "4a0e669f-e3cb-489c-905d-135daa40f59c",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            }
+          },
+          {
+            "appearanceId": "727815fe-b903-4ec8-8167-bdce8dcf531a",
+            "overUnderLineId": "42d8fcc1-93bc-4c84-9bf7-116a6214e6ec",
+            "player": "Caleb Martin",
+            "statDisplay": "Points",
+            "lineValue": "9.5",
+            "over": {
+              "optionId": "29757280-31e0-4378-ae2e-b9b9513eb1e0",
+              "multiplier": "1.0",
+              "americanPrice": "-110"
+            },
+            "under": {
+              "optionId": "5110011a-0950-4bd3-81a4-cb5f8565f394",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            }
+          },
+          {
+            "appearanceId": "bbbcab47-436d-4dfc-8d12-e005b2c43241",
+            "overUnderLineId": "9dacdc52-6cbf-4944-a7c9-7a143efde6c3",
+            "player": "Davion Mitchell",
+            "statDisplay": "Points",
+            "lineValue": "12.5",
+            "over": {
+              "optionId": "ae5d4c64-f568-410e-93c1-0a1815df7007",
+              "multiplier": "1.0",
+              "americanPrice": "-108"
+            },
+            "under": {
+              "optionId": "9e6b220d-d7ad-4e8c-9abc-ce1de39dd874",
+              "multiplier": "1.0",
+              "americanPrice": "-114"
+            }
+          }
+        ],
+        "Combo Picks": [
+          {
+            "appearanceId": "b6c254ba-9fc4-4291-ac6d-c8199df56263",
+            "overUnderLineId": "e71cd21d-107e-4779-8ef8-3ac2ed7ee157",
+            "player": "Cooper Flagg",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "46.5",
+            "over": {
+              "optionId": "6c185cfa-9bc2-411f-bf89-f641c7dbbad9",
+              "multiplier": "1.0",
+              "americanPrice": "-120"
+            },
+            "under": {
+              "optionId": "648d2fc2-447a-488f-b7ae-70b9838d09be",
+              "multiplier": "1.0",
+              "americanPrice": "-104"
+            }
+          },
+          {
+            "appearanceId": "c6b144d2-b419-4793-b515-aede266667be",
+            "overUnderLineId": "fa55d8b9-a7c3-43f9-b45f-95842e7f38a1",
+            "player": "Giannis Antetokounmpo",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "43.5",
+            "over": {
+              "optionId": "bab29ba0-b073-4d07-ae25-01169c4c60b5",
+              "multiplier": "1.0",
+              "americanPrice": "-105"
+            },
+            "under": {
+              "optionId": "3fff580a-2587-460e-aa83-802a22fcbc39",
+              "multiplier": "1.0",
+              "americanPrice": "-118"
+            }
+          },
+          {
+            "appearanceId": "b6c254ba-9fc4-4291-ac6d-c8199df56263",
+            "overUnderLineId": "21afab19-5c6b-4225-ab57-7c60f5ec955f",
+            "player": "Cooper Flagg",
+            "statDisplay": "Rebounds + Assists",
+            "lineValue": "16.5",
+            "over": {
+              "optionId": "d82170d0-cdc8-4b5c-8fb5-c300d6926efb",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            },
+            "under": {
+              "optionId": "c9eed863-4208-4523-8df9-bd0717275ac2",
+              "multiplier": "1.0",
+              "americanPrice": "-110"
+            }
+          },
+          {
+            "appearanceId": "c6b144d2-b419-4793-b515-aede266667be",
+            "overUnderLineId": "aac78cd6-46a4-411f-b22e-fda126c17b8f",
+            "player": "Giannis Antetokounmpo",
+            "statDisplay": "Points + Rebounds",
+            "lineValue": "37.5",
+            "over": {
+              "optionId": "b2ff5c5a-598c-4555-8ea7-d6c7b6b0ead6",
+              "multiplier": "1.0",
+              "americanPrice": "-105"
+            },
+            "under": {
+              "optionId": "ff024222-daf4-40e7-b520-6c4cf76aefa2",
+              "multiplier": "1.0",
+              "americanPrice": "-118"
+            }
+          },
+          {
+            "appearanceId": "b6c254ba-9fc4-4291-ac6d-c8199df56263",
+            "overUnderLineId": "2f1472fd-2242-48af-bfd9-7ce6f3c9f437",
+            "player": "Cooper Flagg",
+            "statDisplay": "Points + Assists",
+            "lineValue": "39.5",
+            "over": {
+              "optionId": "3451c8b5-bb54-42e2-979f-e30924f54976",
+              "multiplier": "1.0",
+              "americanPrice": "-110"
+            },
+            "under": {
+              "optionId": "1b688bfe-66bd-4aef-bce5-561ed72ecbb5",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            }
+          }
+        ],
+        "3-Pointers Made": [
+          {
+            "appearanceId": "c6b144d2-b419-4793-b515-aede266667be",
+            "overUnderLineId": "1684b186-bc83-41b4-a3ac-4b0a6e5d0019",
+            "player": "Giannis Antetokounmpo",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "0.5",
+            "over": {
+              "optionId": "a423c6a6-8304-4967-a885-fb3664b5aad8",
+              "multiplier": "1.0",
+              "americanPrice": "-114"
+            },
+            "under": {
+              "optionId": "f5f13952-5cf2-473e-b7a5-ff82ea174287",
+              "multiplier": "1.0",
+              "americanPrice": "-108"
+            }
+          },
+          {
+            "appearanceId": "8bd5c346-b6dd-4c15-872b-e6703b53e5b5",
+            "overUnderLineId": "4cad824c-887e-4ed0-945c-70b7735fb9e0",
+            "player": "Klay Thompson",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "3.5",
+            "over": {
+              "optionId": "223511f6-ff99-4c5a-be2b-ac5ffd847558",
+              "multiplier": "1.09",
+              "americanPrice": "+120"
+            },
+            "under": {
+              "optionId": "792380ff-6d2e-410f-bc9b-ad0044dd93db",
+              "multiplier": "0.85",
+              "americanPrice": "-148"
+            }
+          },
+          {
+            "appearanceId": "b6c254ba-9fc4-4291-ac6d-c8199df56263",
+            "overUnderLineId": "a1da14c5-ad96-4ec5-a166-a789947bb9f7",
+            "player": "Cooper Flagg",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "1.5",
+            "over": {
+              "optionId": "e27a7d9c-1c05-48fe-8030-5766bb1c0817",
+              "multiplier": "0.94",
+              "americanPrice": "-124"
+            },
+            "under": {
+              "optionId": "9ffdfd9c-97ab-4710-9625-221518087696",
+              "multiplier": "1.05",
+              "americanPrice": "+101"
+            }
+          }
+        ],
+        "Assists": [
+          {
+            "appearanceId": "b6c254ba-9fc4-4291-ac6d-c8199df56263",
+            "overUnderLineId": "8b6cc0dd-1508-4896-ae3e-82046e2789a0",
+            "player": "Cooper Flagg",
+            "statDisplay": "Assists",
+            "lineValue": "9.5",
+            "over": {
+              "optionId": "f6918da8-1cfe-409f-b640-35fb3484dcb2",
+              "multiplier": "1.0",
+              "americanPrice": "-104"
+            },
+            "under": {
+              "optionId": "61307297-52a0-4952-b1d3-4a5e13f856d8",
+              "multiplier": "1.0",
+              "americanPrice": "-120"
+            }
+          },
+          {
+            "appearanceId": "bbbcab47-436d-4dfc-8d12-e005b2c43241",
+            "overUnderLineId": "2d8d3f52-11a9-488d-b098-1411440c80ce",
+            "player": "Davion Mitchell",
+            "statDisplay": "Assists",
+            "lineValue": "7.5",
+            "over": {
+              "optionId": "46c38d23-39b0-4a06-a414-81e2dbd8c3ae",
+              "multiplier": "1.0",
+              "americanPrice": "-117"
+            },
+            "under": {
+              "optionId": "b10f2d29-93f5-4c69-917a-e83e5757c461",
+              "multiplier": "1.0",
+              "americanPrice": "-106"
+            }
+          }
+        ],
+        "Rebounds": [
+          {
+            "appearanceId": "b6c254ba-9fc4-4291-ac6d-c8199df56263",
+            "overUnderLineId": "15e27411-f8c4-44a0-af86-c0190eaeed6a",
+            "player": "Cooper Flagg",
+            "statDisplay": "Rebounds",
+            "lineValue": "7.5",
+            "over": {
+              "optionId": "6e82c82c-a1e4-4f01-bf78-d07943e1d5ea",
+              "multiplier": "1.11",
+              "americanPrice": "+118"
+            },
+            "under": {
+              "optionId": "2aad5984-987b-4c97-adbf-a835dedbee6a",
+              "multiplier": "0.86",
+              "americanPrice": "-145"
+            }
+          },
+          {
+            "appearanceId": "c6b144d2-b419-4793-b515-aede266667be",
+            "overUnderLineId": "4b5af97f-dd64-4161-9430-68809b79fa13",
+            "player": "Giannis Antetokounmpo",
+            "statDisplay": "Rebounds",
+            "lineValue": "11.5",
+            "over": {
+              "optionId": "4bb56c47-daa5-4c98-b10e-fa487fee53fd",
+              "multiplier": "1.06",
+              "americanPrice": "+105"
+            },
+            "under": {
+              "optionId": "4c1da919-56dc-4596-a80d-5b55615d18db",
+              "multiplier": "0.9",
+              "americanPrice": "-129"
+            }
+          },
+          {
+            "appearanceId": "26f1fde8-7bfe-4aa4-b338-6e758c7d7984",
+            "overUnderLineId": "f686d2fc-cd65-40da-81f4-4e0c347881f7",
+            "player": "Morez Johnson Jr.",
+            "statDisplay": "Rebounds",
+            "lineValue": "7.5",
+            "over": {
+              "optionId": "a6f968d4-c50a-4730-b90f-279c1adf34f3",
+              "multiplier": "0.88",
+              "americanPrice": "-134"
+            },
+            "under": {
+              "optionId": "b4cacbc4-e5bd-4d1e-aa40-14a67a24e789",
+              "multiplier": "1.08",
+              "americanPrice": "+109"
+            }
+          }
+        ],
+        "To Record a Double Double": [
+          {
+            "appearanceId": "c6b144d2-b419-4793-b515-aede266667be",
+            "overUnderLineId": "56d3294a-75fc-47a2-a1d4-87319a414edd",
+            "player": "Giannis Antetokounmpo",
+            "statDisplay": "To Record a Double Double",
+            "lineValue": "0.5",
+            "over": {
+              "optionId": "69bbb6d5-4d47-4910-b9af-faa93a98da35",
+              "multiplier": "0.69",
+              "americanPrice": "-304"
+            },
+            "under": null
+          }
+        ]
+      }
+    },
+    {
+      "gameId": 212343,
+      "eventName": "MIL @ OKC",
+      "fullTitle": "Milwaukee Bucks @ Oklahoma City Thunder",
+      "startsAt": "Tue 08:00pm",
+      "markets": {
+        "Points": [
+          {
+            "appearanceId": "2ffe3b01-204f-4be6-8a2a-2297974472cf",
+            "overUnderLineId": "8ee2790d-2945-48ba-a43d-909822546ab1",
+            "player": "Jared McCain",
+            "statDisplay": "Points",
+            "lineValue": "18.5",
+            "over": {
+              "optionId": "62438bce-609d-43b3-ab46-780d3e93091d",
+              "multiplier": "1.04",
+              "americanPrice": "+100"
+            },
+            "under": {
+              "optionId": "85bdf26e-2bfa-451f-a579-fe572c7a8965",
+              "multiplier": "0.95",
+              "americanPrice": "-122"
+            }
+          },
+          {
+            "appearanceId": "85c4e87c-5d48-4671-b618-c20453bea5f4",
+            "overUnderLineId": "e928b30b-6218-4e35-b4a4-c9d595cfac2b",
+            "player": "Shai Gilgeous-Alexander",
+            "statDisplay": "Points",
+            "lineValue": "31.5",
+            "over": {
+              "optionId": "0cb2861f-9f1d-4943-93b6-8ec5af4a0c2d",
+              "multiplier": "1.0",
+              "americanPrice": "-114"
+            },
+            "under": {
+              "optionId": "d7a0ef4e-dfb0-4216-b6c4-170d9eeb719d",
+              "multiplier": "1.0",
+              "americanPrice": "-108"
+            }
+          },
+          {
+            "appearanceId": "35646d3e-4976-41d6-8256-2f825d3ddba8",
+            "overUnderLineId": "f90e1ca9-9271-4adb-a973-a03c6c4a46e9",
+            "player": "Kel'el Ware",
+            "statDisplay": "Points",
+            "lineValue": "15.5",
+            "over": {
+              "optionId": "05bf6556-e778-4a7d-9aeb-d216ce69a444",
+              "multiplier": "0.95",
+              "americanPrice": "-122"
+            },
+            "under": {
+              "optionId": "a3a606fa-3bd8-47a8-8e27-d666394028b2",
+              "multiplier": "1.04",
+              "americanPrice": "+100"
+            }
+          },
+          {
+            "appearanceId": "ff19da83-5256-4668-bd00-4d6d511770c7",
+            "overUnderLineId": "3f1b1824-c81f-471f-8e41-e3e44c7077fe",
+            "player": "Aday Mara",
+            "statDisplay": "Points",
+            "lineValue": "12.5",
+            "over": {
+              "optionId": "1de900d6-943f-42f7-8477-a9d741cfe13e",
+              "multiplier": "1.0",
+              "americanPrice": "-114"
+            },
+            "under": {
+              "optionId": "aca5d194-f4a9-41c2-ac7b-b981cb38dc00",
+              "multiplier": "1.0",
+              "americanPrice": "-108"
+            }
+          },
+          {
+            "appearanceId": "b7002ce6-6fbc-4744-a966-ab30eace80d9",
+            "overUnderLineId": "9d2dabd5-54da-4736-b086-7a2c6bb2c880",
+            "player": "Brayden Burries",
+            "statDisplay": "Points",
+            "lineValue": "16.5",
+            "over": {
+              "optionId": "ab4516f6-6e3e-4233-8022-a024a47aea76",
+              "multiplier": "1.0",
+              "americanPrice": "-106"
+            },
+            "under": {
+              "optionId": "16fe992b-4754-4a78-ae99-5c9081d6af5d",
+              "multiplier": "1.0",
+              "americanPrice": "-117"
+            }
+          },
+          {
+            "appearanceId": "8ea58b20-ba31-4200-a879-78dcb2dd0a6a",
+            "overUnderLineId": "0c6b9438-a44d-4798-8e38-140fb845f57e",
+            "player": "Tyler Herro",
+            "statDisplay": "Points",
+            "lineValue": "19.5",
+            "over": {
+              "optionId": "a734b654-0fe5-4958-8e5c-fac73bb13e71",
+              "multiplier": "1.0",
+              "americanPrice": "-110"
+            },
+            "under": {
+              "optionId": "601e0243-3564-4bd2-a6dc-9f21c2b9bbb1",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            }
+          }
+        ],
+        "Combo Picks": [
+          {
+            "appearanceId": "2ffe3b01-204f-4be6-8a2a-2297974472cf",
+            "overUnderLineId": "ac6cad2d-45f5-4f33-b5ca-56dd07940403",
+            "player": "Jared McCain",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "23.5",
+            "over": {
+              "optionId": "da2050b9-d529-4a7a-aa6e-00c64c99174b",
+              "multiplier": "1.0",
+              "americanPrice": "-117"
+            },
+            "under": {
+              "optionId": "1bc611fe-cd95-48af-ac40-90fb0d7a97fa",
+              "multiplier": "1.0",
+              "americanPrice": "-106"
+            }
+          },
+          {
+            "appearanceId": "85c4e87c-5d48-4671-b618-c20453bea5f4",
+            "overUnderLineId": "9946374a-2fc6-439d-ad90-e9a482b14e10",
+            "player": "Shai Gilgeous-Alexander",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "41.5",
+            "over": {
+              "optionId": "dac784c1-95fb-42a3-bfe4-7c364a47b23e",
+              "multiplier": "1.0",
+              "americanPrice": "-120"
+            },
+            "under": {
+              "optionId": "d2562c0d-3c51-4856-88c8-a7d87f8acf52",
+              "multiplier": "1.0",
+              "americanPrice": "-103"
+            }
+          },
+          {
+            "appearanceId": "2ffe3b01-204f-4be6-8a2a-2297974472cf",
+            "overUnderLineId": "ae59120a-d7d3-489f-a87b-cd6c97b88647",
+            "player": "Jared McCain",
+            "statDisplay": "Points + Assists",
+            "lineValue": "20.5",
+            "over": {
+              "optionId": "4403d5c3-8d49-4088-915b-6e13cc5020e0",
+              "multiplier": "1.0",
+              "americanPrice": "-107"
+            },
+            "under": {
+              "optionId": "ada17ebb-ea0f-4a24-aa02-32c05bbff5b2",
+              "multiplier": "1.0",
+              "americanPrice": "-115"
+            }
+          },
+          {
+            "appearanceId": "35646d3e-4976-41d6-8256-2f825d3ddba8",
+            "overUnderLineId": "5c239c71-e606-4be2-957f-3b7644775e9a",
+            "player": "Kel'el Ware",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "27.5",
+            "over": {
+              "optionId": "f9b1a9fd-96e5-4081-8f2c-a9bceebe5f46",
+              "multiplier": "1.0",
+              "americanPrice": "-115"
+            },
+            "under": {
+              "optionId": "73f427b7-b5b2-438d-abbc-3397559d1606",
+              "multiplier": "1.0",
+              "americanPrice": "-107"
+            }
+          },
+          {
+            "appearanceId": "2ffe3b01-204f-4be6-8a2a-2297974472cf",
+            "overUnderLineId": "2cc435f2-7ef6-4f1d-86ed-19547b6db6b5",
+            "player": "Jared McCain",
+            "statDisplay": "Rebounds + Assists",
+            "lineValue": "5.5",
+            "over": {
+              "optionId": "c2aff702-31cc-4f28-9db4-9a3521ec6646",
+              "multiplier": "1.08",
+              "americanPrice": "+108"
+            },
+            "under": {
+              "optionId": "ca33581d-0386-42ee-852b-5cac68cf24eb",
+              "multiplier": "0.89",
+              "americanPrice": "-132"
+            }
+          },
+          {
+            "appearanceId": "8ea58b20-ba31-4200-a879-78dcb2dd0a6a",
+            "overUnderLineId": "73a2ab14-f67f-40ef-94cc-f6055f8a497d",
+            "player": "Tyler Herro",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "27.5",
+            "over": {
+              "optionId": "2669a502-e512-4577-a49f-36268a3e4aa5",
+              "multiplier": "1.0",
+              "americanPrice": "-120"
+            },
+            "under": {
+              "optionId": "b507f165-9fdd-49b5-a110-abf9dee8f49c",
+              "multiplier": "1.0",
+              "americanPrice": "-104"
+            }
+          },
+          {
+            "appearanceId": "35646d3e-4976-41d6-8256-2f825d3ddba8",
+            "overUnderLineId": "a2144804-ab22-4229-aaf3-72bbc2d34881",
+            "player": "Kel'el Ware",
+            "statDisplay": "Points + Rebounds",
+            "lineValue": "26.5",
+            "over": {
+              "optionId": "2987cb6a-083c-455c-a711-85e5d2440f59",
+              "multiplier": "1.04",
+              "americanPrice": "+100"
+            },
+            "under": {
+              "optionId": "2f541535-2e14-4ef2-8260-07b8a54f11e9",
+              "multiplier": "0.95",
+              "americanPrice": "-122"
+            }
+          }
+        ],
+        "3-Pointers Made": [
+          {
+            "appearanceId": "2ffe3b01-204f-4be6-8a2a-2297974472cf",
+            "overUnderLineId": "5a375711-e89b-4aac-a829-695b4b0aee60",
+            "player": "Jared McCain",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "2.5",
+            "over": {
+              "optionId": "c43f1721-e0be-4979-9b69-afb71a4cfda9",
+              "multiplier": "0.84",
+              "americanPrice": "-150"
+            },
+            "under": {
+              "optionId": "684bff17-31ef-40f4-8dba-46445f7f0386",
+              "multiplier": "1.09",
+              "americanPrice": "+122"
+            }
+          },
+          {
+            "appearanceId": "8ea58b20-ba31-4200-a879-78dcb2dd0a6a",
+            "overUnderLineId": "cda0201c-918f-4b18-8420-5f88d7a0dce6",
+            "player": "Tyler Herro",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "2.5",
+            "over": {
+              "optionId": "36ea8fdd-c7dc-4fd0-b8bb-52d79fc61b3d",
+              "multiplier": "0.86",
+              "americanPrice": "-145"
+            },
+            "under": {
+              "optionId": "7a12cd62-d766-430a-8206-5ed6f9879c5c",
+              "multiplier": "1.11",
+              "americanPrice": "+118"
+            }
+          },
+          {
+            "appearanceId": "85c4e87c-5d48-4671-b618-c20453bea5f4",
+            "overUnderLineId": "9a8d5ca4-9818-453d-9bfd-d995fb7f03df",
+            "player": "Shai Gilgeous-Alexander",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "1.5",
+            "over": {
+              "optionId": "ac1482bb-93bb-4097-8d4f-63d5c4d56004",
+              "multiplier": "0.81",
+              "americanPrice": "-167"
+            },
+            "under": {
+              "optionId": "781efc06-c8ec-420a-8c2d-c2846841a518",
+              "multiplier": "1.16",
+              "americanPrice": "+134"
+            }
+          }
+        ],
+        "Assists": [
+          {
+            "appearanceId": "85c4e87c-5d48-4671-b618-c20453bea5f4",
+            "overUnderLineId": "03b91c1c-4a46-40f7-b6c5-65fa38bbcf49",
+            "player": "Shai Gilgeous-Alexander",
+            "statDisplay": "Assists",
+            "lineValue": "5.5",
+            "over": {
+              "optionId": "3c6ec9be-0f01-4a42-a850-4f374ee4c2b6",
+              "multiplier": "0.9",
+              "americanPrice": "-129"
+            },
+            "under": {
+              "optionId": "6708b5f1-e1df-4d5b-8ef4-0a62f8fd23a1",
+              "multiplier": "1.06",
+              "americanPrice": "+105"
+            }
+          }
+        ],
+        "Rebounds": [
+          {
+            "appearanceId": "d6200d49-1bb1-4890-9e0c-90abecd81bdd",
+            "overUnderLineId": "f4af9cbf-b1bb-45fd-b579-97b68d9f0a48",
+            "player": "Isaiah Hartenstein",
+            "statDisplay": "Rebounds",
+            "lineValue": "11.5",
+            "over": {
+              "optionId": "5dad5576-1ce9-4361-9a9a-dcdc164e2079",
+              "multiplier": "1.1",
+              "americanPrice": "+115"
+            },
+            "under": {
+              "optionId": "8dbef23d-691d-4216-8b0b-380d7974aacf",
+              "multiplier": "0.86",
+              "americanPrice": "-141"
+            }
+          },
+          {
+            "appearanceId": "2ffe3b01-204f-4be6-8a2a-2297974472cf",
+            "overUnderLineId": "4e470ec6-4814-455f-bd4f-a470868ac68a",
+            "player": "Jared McCain",
+            "statDisplay": "Rebounds",
+            "lineValue": "3.5",
+            "over": {
+              "optionId": "19a68416-1741-4b1a-aab1-d87acf79c949",
+              "multiplier": "1.11",
+              "americanPrice": "+125"
+            },
+            "under": {
+              "optionId": "6a1d2cb4-8816-4248-9d7d-988ec3b16cb1",
+              "multiplier": "0.83",
+              "americanPrice": "-154"
+            }
+          },
+          {
+            "appearanceId": "35646d3e-4976-41d6-8256-2f825d3ddba8",
+            "overUnderLineId": "b32b76dd-8e3c-40e2-8bb1-de70501d3c89",
+            "player": "Kel'el Ware",
+            "statDisplay": "Rebounds",
+            "lineValue": "10.5",
+            "over": {
+              "optionId": "7c3cbe83-bd00-4578-b02b-cbf5a6da2f83",
+              "multiplier": "1.07",
+              "americanPrice": "+107"
+            },
+            "under": {
+              "optionId": "d8b0272f-c45d-42c2-961d-864d444bae53",
+              "multiplier": "0.9",
+              "americanPrice": "-130"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "gameId": 212339,
+      "eventName": "ORL @ CHA",
+      "fullTitle": "Orlando Magic @ Charlotte Hornets",
+      "startsAt": "Tue 07:00pm",
+      "markets": {
+        "Points": [
+          {
+            "appearanceId": "73664603-61ea-46b3-9595-5b257140f6de",
+            "overUnderLineId": "58bed27d-c58d-4c54-acb8-7a8ee74791af",
+            "player": "Desmond Bane",
+            "statDisplay": "Points",
+            "lineValue": "19.5",
+            "over": {
+              "optionId": "aeca820c-5467-40f8-8f99-d4a50371fb20",
+              "multiplier": "1.0",
+              "americanPrice": "-115"
+            },
+            "under": {
+              "optionId": "dcab7cd0-3b3a-4310-8edd-2d5711832552",
+              "multiplier": "1.0",
+              "americanPrice": "-107"
+            }
+          },
+          {
+            "appearanceId": "74327cd1-86d8-46de-bfde-763a04e4119b",
+            "overUnderLineId": "f125d4d7-1542-4602-8f02-627358640aed",
+            "player": "Naz Reid",
+            "statDisplay": "Points",
+            "lineValue": "17.5",
+            "over": {
+              "optionId": "135bf617-f54e-4b70-8efd-c9448e3578e1",
+              "multiplier": "1.07",
+              "americanPrice": "+106"
+            },
+            "under": {
+              "optionId": "14a0dea5-066a-4d64-a853-221073b3aca7",
+              "multiplier": "0.9",
+              "americanPrice": "-130"
+            }
+          },
+          {
+            "appearanceId": "2c8a370d-ecb6-4485-a1b2-54dfc77e7335",
+            "overUnderLineId": "a96158cf-7ca4-484a-9329-aea864eabae2",
+            "player": "Brandon Miller",
+            "statDisplay": "Points",
+            "lineValue": "21.5",
+            "over": {
+              "optionId": "e2a5553c-f523-4bf5-a0e9-df4fc4522cf2",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            },
+            "under": {
+              "optionId": "6dc045f8-9f4e-49f8-a13b-cb9d1571ae92",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            }
+          },
+          {
+            "appearanceId": "0da7db6b-18ed-43d8-b7c1-29dc1a096b84",
+            "overUnderLineId": "f86ddcd3-3132-4514-a6c3-05e29b48b1d7",
+            "player": "Dennis Schroder",
+            "statDisplay": "Points",
+            "lineValue": "10.5",
+            "over": {
+              "optionId": "dd01297e-e370-43f6-ad3e-6976e96e4e49",
+              "multiplier": "1.04",
+              "americanPrice": "+100"
+            },
+            "under": {
+              "optionId": "2dd57fdd-9748-44d6-84e9-898483fee90b",
+              "multiplier": "0.95",
+              "americanPrice": "-122"
+            }
+          },
+          {
+            "appearanceId": "561f1dd4-efeb-45bb-9de7-0bdba6b27929",
+            "overUnderLineId": "d6f452b8-b814-43c2-bcb0-f20ee601d15f",
+            "player": "Kevin Porter Jr.",
+            "statDisplay": "Points",
+            "lineValue": "9.5",
+            "over": {
+              "optionId": "74259449-79aa-45ce-8126-0a31cc0aa1f9",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            },
+            "under": {
+              "optionId": "f93a40a8-4429-4134-b800-a6e434c6f002",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            }
+          },
+          {
+            "appearanceId": "27b43cdf-51d6-4a6a-964d-67f0a71772a9",
+            "overUnderLineId": "7e582478-d496-40bf-9407-2af6839a2318",
+            "player": "Anthony Black",
+            "statDisplay": "Points",
+            "lineValue": "13.5",
+            "over": {
+              "optionId": "f485fbae-e3ad-4a50-a624-4a9c535c18a1",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            },
+            "under": {
+              "optionId": "3e292c5f-cde5-46ea-b8be-8bcaf35ee183",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            }
+          },
+          {
+            "appearanceId": "416ea583-bddd-4d49-9ac2-4b1c4d56ea66",
+            "overUnderLineId": "299e65ef-8907-4ee9-8262-af931f916ff0",
+            "player": "Tristan da Silva",
+            "statDisplay": "Points",
+            "lineValue": "13.5",
+            "over": {
+              "optionId": "2761fcf8-d143-415c-984f-aff51826b347",
+              "multiplier": "1.07",
+              "americanPrice": "+106"
+            },
+            "under": {
+              "optionId": "b42e8a84-2814-4e3f-bb02-d5632ee3903b",
+              "multiplier": "0.9",
+              "americanPrice": "-130"
+            }
+          }
+        ],
+        "Combo Picks": [
+          {
+            "appearanceId": "74327cd1-86d8-46de-bfde-763a04e4119b",
+            "overUnderLineId": "ae5639a7-fb7c-4b97-b57e-ca5d941f18c8",
+            "player": "Naz Reid",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "27.5",
+            "over": {
+              "optionId": "caf9e351-68b7-4107-89c4-fa135486a9c5",
+              "multiplier": "1.0",
+              "americanPrice": "-105"
+            },
+            "under": {
+              "optionId": "5005fbd2-c3ee-405d-8801-a4ced76a4e7b",
+              "multiplier": "1.0",
+              "americanPrice": "-118"
+            }
+          },
+          {
+            "appearanceId": "73664603-61ea-46b3-9595-5b257140f6de",
+            "overUnderLineId": "f058e413-1b15-43ed-8000-204969f50abd",
+            "player": "Desmond Bane",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "26.5",
+            "over": {
+              "optionId": "6202298d-2e46-4d45-bf93-9f6dde697332",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            },
+            "under": {
+              "optionId": "eff27814-2fca-4b21-aa9d-cfedefbce85e",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            }
+          },
+          {
+            "appearanceId": "2c8a370d-ecb6-4485-a1b2-54dfc77e7335",
+            "overUnderLineId": "fff546f0-76ca-4bce-a538-e5bfdcb09965",
+            "player": "Brandon Miller",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "29.5",
+            "over": {
+              "optionId": "8949ea22-aadd-4287-9e8b-595d8a846707",
+              "multiplier": "1.0",
+              "americanPrice": "-117"
+            },
+            "under": {
+              "optionId": "87432f51-f8dd-4f30-a5e0-15762a9024e8",
+              "multiplier": "1.0",
+              "americanPrice": "-106"
+            }
+          },
+          {
+            "appearanceId": "416ea583-bddd-4d49-9ac2-4b1c4d56ea66",
+            "overUnderLineId": "2fa07f8e-8b46-4244-8d9d-dfe2b063165a",
+            "player": "Tristan da Silva",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "18.5",
+            "over": {
+              "optionId": "5909c883-07bb-456e-8a8f-9d85474cd64a",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            },
+            "under": {
+              "optionId": "ec2f285b-32d9-4ce0-904d-b04718cc715a",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            }
+          },
+          {
+            "appearanceId": "73664603-61ea-46b3-9595-5b257140f6de",
+            "overUnderLineId": "e7f7a22f-6a7e-4562-b459-8d4fec560d56",
+            "player": "Desmond Bane",
+            "statDisplay": "Points + Assists",
+            "lineValue": "22.5",
+            "over": {
+              "optionId": "1bd185bb-d404-4512-a523-583d74562ad6",
+              "multiplier": "0.95",
+              "americanPrice": "-122"
+            },
+            "under": {
+              "optionId": "2c4f9be6-c302-4e56-996e-d6af598625af",
+              "multiplier": "1.04",
+              "americanPrice": "+100"
+            }
+          },
+          {
+            "appearanceId": "0da7db6b-18ed-43d8-b7c1-29dc1a096b84",
+            "overUnderLineId": "dacb5c6f-14d5-46d6-9fd3-88de3d820361",
+            "player": "Dennis Schroder",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "18.5",
+            "over": {
+              "optionId": "ff01a335-0fd7-49f8-b932-3ef4bbc2dcc6",
+              "multiplier": "1.0",
+              "americanPrice": "-121"
+            },
+            "under": {
+              "optionId": "532d7f26-356e-42e8-bea8-c7fad9947752",
+              "multiplier": "1.0",
+              "americanPrice": "-103"
+            }
+          },
+          {
+            "appearanceId": "74327cd1-86d8-46de-bfde-763a04e4119b",
+            "overUnderLineId": "d427c00b-027e-47ed-a56a-007caf3d8147",
+            "player": "Naz Reid",
+            "statDisplay": "Rebounds + Assists",
+            "lineValue": "10.5",
+            "over": {
+              "optionId": "72ddba49-27db-4f9b-a6b3-c97c2ed049ee",
+              "multiplier": "1.0",
+              "americanPrice": "-115"
+            },
+            "under": {
+              "optionId": "c7155ff7-ec93-4d30-97e4-b6842e5c97c4",
+              "multiplier": "1.0",
+              "americanPrice": "-107"
+            }
+          }
+        ],
+        "3-Pointers Made": [
+          {
+            "appearanceId": "73664603-61ea-46b3-9595-5b257140f6de",
+            "overUnderLineId": "736fca49-4303-428b-aa94-4e91e26849be",
+            "player": "Desmond Bane",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "3.5",
+            "over": {
+              "optionId": "78e0f74c-c682-4009-ba03-499881e9dde6",
+              "multiplier": "1.09",
+              "americanPrice": "+113"
+            },
+            "under": {
+              "optionId": "6849af3a-3440-4f4c-ad2d-6ccd419c7c22",
+              "multiplier": "0.87",
+              "americanPrice": "-139"
+            }
+          }
+        ],
+        "Rebounds": [
+          {
+            "appearanceId": "bfc7db56-0f12-4737-a9bb-00c635fafacb",
+            "overUnderLineId": "ea3e4242-778e-444b-8c1a-8501858e82af",
+            "player": "Nikola Vucevic",
+            "statDisplay": "Rebounds",
+            "lineValue": "6.5",
+            "over": {
+              "optionId": "011a6dc1-584a-4e56-8c5f-f7aafb38886c",
+              "multiplier": "0.9",
+              "americanPrice": "-130"
+            },
+            "under": {
+              "optionId": "6fb8d8aa-0d91-488f-b23f-4bc3c846201d",
+              "multiplier": "1.07",
+              "americanPrice": "+106"
+            }
+          },
+          {
+            "appearanceId": "74327cd1-86d8-46de-bfde-763a04e4119b",
+            "overUnderLineId": "62cb1ffc-7b02-4a6a-bd24-0aa02c86a46c",
+            "player": "Naz Reid",
+            "statDisplay": "Rebounds",
+            "lineValue": "7.5",
+            "over": {
+              "optionId": "5d693eda-7a01-4615-a13b-8787a100ca17",
+              "multiplier": "1.0",
+              "americanPrice": "-110"
+            },
+            "under": {
+              "optionId": "f4480712-1cf3-43c2-abb5-5d764394ea1e",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            }
+          },
+          {
+            "appearanceId": "984854d6-f461-48b3-861b-65792640355c",
+            "overUnderLineId": "e7d4c840-01a4-4a87-9670-12354c0b3620",
+            "player": "Moussa Diabate",
+            "statDisplay": "Rebounds",
+            "lineValue": "8.5",
+            "over": {
+              "optionId": "fc56c927-9a86-49c0-8a19-c15fc4e8bfaf",
+              "multiplier": "1.08",
+              "americanPrice": "+108"
+            },
+            "under": {
+              "optionId": "6d3974ca-7080-4809-8d16-f6a0ceb1e604",
+              "multiplier": "0.89",
+              "americanPrice": "-132"
+            }
+          },
+          {
+            "appearanceId": "73664603-61ea-46b3-9595-5b257140f6de",
+            "overUnderLineId": "a342f2ae-cb52-42bd-aa8e-c6ed2b862cee",
+            "player": "Desmond Bane",
+            "statDisplay": "Rebounds",
+            "lineValue": "3.5",
+            "over": {
+              "optionId": "109c26f9-f4a7-4616-82fe-db7e937f94ba",
+              "multiplier": "1.0",
+              "americanPrice": "-113"
+            },
+            "under": {
+              "optionId": "bb57f8b2-db3a-4c36-9d29-cf85c26855c7",
+              "multiplier": "1.0",
+              "americanPrice": "-109"
+            }
+          }
+        ],
+        "Assists": [
+          {
+            "appearanceId": "74327cd1-86d8-46de-bfde-763a04e4119b",
+            "overUnderLineId": "101248b8-5014-4ea2-a6a1-cee63f1c5e32",
+            "player": "Naz Reid",
+            "statDisplay": "Assists",
+            "lineValue": "2.5",
+            "over": {
+              "optionId": "d12cc4c3-b52e-4ffb-8055-976e51fc64a2",
+              "multiplier": "1.0",
+              "americanPrice": "-114"
+            },
+            "under": {
+              "optionId": "d5533c9f-9a57-4723-826e-644d28b01995",
+              "multiplier": "1.0",
+              "americanPrice": "-108"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "gameId": 212344,
+      "eventName": "PHI @ SAC",
+      "fullTitle": "Philadelphia 76ers @ Sacramento Kings",
+      "startsAt": "Tue 10:00pm",
+      "markets": {
+        "Points": [
+          {
+            "appearanceId": "7e28dd91-1efe-4aa0-aebb-a8fec0f96b20",
+            "overUnderLineId": "c4242507-a58a-4673-bff0-23f1b684d518",
+            "player": "Tyrese Maxey",
+            "statDisplay": "Points",
+            "lineValue": "25.5",
+            "over": {
+              "optionId": "2f511bdc-74fe-4917-bb44-29ddee0d3e60",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            },
+            "under": {
+              "optionId": "578e6ac7-8475-41f7-8dca-40819ec6d23a",
+              "multiplier": "1.0",
+              "americanPrice": "-110"
+            }
+          },
+          {
+            "appearanceId": "9a600b58-e19e-4d35-8b58-bd733b635e30",
+            "overUnderLineId": "f3d45047-07eb-4198-ad54-306690302d8a",
+            "player": "Darius Acuff Jr.",
+            "statDisplay": "Points",
+            "lineValue": "23.5",
+            "over": {
+              "optionId": "b2263d0f-397b-4d0c-9b81-605a624c21ee",
+              "multiplier": "0.95",
+              "americanPrice": "-122"
+            },
+            "under": {
+              "optionId": "d453a4f6-50c4-48d4-b005-71683fedb1e9",
+              "multiplier": "1.04",
+              "americanPrice": "+100"
+            }
+          },
+          {
+            "appearanceId": "ef4e391f-59d0-403e-ad40-94c063cc923b",
+            "overUnderLineId": "733f18c2-a846-4982-b604-3fec52f3e111",
+            "player": "LeBron James",
+            "statDisplay": "Points",
+            "lineValue": "16.5",
+            "over": {
+              "optionId": "8678d211-7fef-4393-8dd0-ae5381b97f92",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            },
+            "under": {
+              "optionId": "3077710a-4f3a-473a-a016-878a84e33a69",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            }
+          },
+          {
+            "appearanceId": "3849565f-038a-45f9-98f3-ab8061563f6d",
+            "overUnderLineId": "60dc1dde-b1ed-420e-bc97-4ae0d27edfe0",
+            "player": "Zach LaVine",
+            "statDisplay": "Points",
+            "lineValue": "17.5",
+            "over": {
+              "optionId": "b16678f0-8aed-411f-99ca-77b9be4b5007",
+              "multiplier": "1.0",
+              "americanPrice": "-103"
+            },
+            "under": {
+              "optionId": "3438a085-3d2e-49f2-88e2-3fe3a3f73853",
+              "multiplier": "1.0",
+              "americanPrice": "-121"
+            }
+          },
+          {
+            "appearanceId": "e70be570-2610-425e-b2a9-fb56205fd552",
+            "overUnderLineId": "4a28462c-bee7-48f2-b67b-4740d785a27a",
+            "player": "Jaylen Brown",
+            "statDisplay": "Points",
+            "lineValue": "21.5",
+            "over": {
+              "optionId": "64eb3b9d-2bdf-4431-94c3-0ed87a79097a",
+              "multiplier": "1.05",
+              "americanPrice": "+104"
+            },
+            "under": {
+              "optionId": "a8ccd7d5-9d42-4dff-938e-8395c0a9bf20",
+              "multiplier": "0.91",
+              "americanPrice": "-127"
+            }
+          },
+          {
+            "appearanceId": "681928a0-4622-409f-84b0-ab2517bc928a",
+            "overUnderLineId": "017a4fa6-6142-4e76-af7b-050524b73fa4",
+            "player": "Domantas Sabonis",
+            "statDisplay": "Points",
+            "lineValue": "14.5",
+            "over": {
+              "optionId": "7af8c6bb-e14a-4bec-9cde-fed8795dfb83",
+              "multiplier": "1.0",
+              "americanPrice": "-108"
+            },
+            "under": {
+              "optionId": "9d460ec9-7c00-4df2-a573-6b62b0362ffe",
+              "multiplier": "1.0",
+              "americanPrice": "-114"
+            }
+          },
+          {
+            "appearanceId": "edbefade-53a4-4ee6-96ef-c1b61fe9dd71",
+            "overUnderLineId": "6e41e55a-1b39-4e70-a2fe-e108b48c648c",
+            "player": "Joel Embiid",
+            "statDisplay": "Points",
+            "lineValue": "20.5",
+            "over": {
+              "optionId": "cecd3c33-17d2-4017-8a66-9584ca94d21f",
+              "multiplier": "1.0",
+              "americanPrice": "-121"
+            },
+            "under": {
+              "optionId": "8174ba91-3da5-4761-aade-44dc73614dab",
+              "multiplier": "1.0",
+              "americanPrice": "-103"
+            }
+          }
+        ],
+        "3-Pointers Made": [
+          {
+            "appearanceId": "ef4e391f-59d0-403e-ad40-94c063cc923b",
+            "overUnderLineId": "1d56cd03-b34f-4074-961f-9f45e4681af7",
+            "player": "LeBron James",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "1.5",
+            "over": {
+              "optionId": "c82cf0b6-e9e7-4176-aa87-08efabffa658",
+              "multiplier": "0.94",
+              "americanPrice": "-124"
+            },
+            "under": {
+              "optionId": "43e9a4e5-0997-445d-9c53-3836f20e00e5",
+              "multiplier": "1.05",
+              "americanPrice": "+101"
+            }
+          },
+          {
+            "appearanceId": "9a600b58-e19e-4d35-8b58-bd733b635e30",
+            "overUnderLineId": "7ae0ece8-26ce-4c73-bf17-f91e76c33202",
+            "player": "Darius Acuff Jr.",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "2.5",
+            "over": {
+              "optionId": "9de6b14a-f04a-4969-8fbd-4d8119eeb1ac",
+              "multiplier": "1.0",
+              "americanPrice": "-120"
+            },
+            "under": {
+              "optionId": "8e04d649-2ee8-4f93-9325-ba3626791821",
+              "multiplier": "1.0",
+              "americanPrice": "-104"
+            }
+          },
+          {
+            "appearanceId": "7e28dd91-1efe-4aa0-aebb-a8fec0f96b20",
+            "overUnderLineId": "ae29500a-bf47-4156-a594-378e540a8750",
+            "player": "Tyrese Maxey",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "2.5",
+            "over": {
+              "optionId": "df8fd45f-c95d-4598-9dfe-0a8faec13301",
+              "multiplier": "1.05",
+              "americanPrice": "+104"
+            },
+            "under": {
+              "optionId": "15a8d5a0-d361-43c5-bc65-c62f292179e3",
+              "multiplier": "0.91",
+              "americanPrice": "-127"
+            }
+          },
+          {
+            "appearanceId": "edbefade-53a4-4ee6-96ef-c1b61fe9dd71",
+            "overUnderLineId": "01602ade-0288-4983-9c1b-7e8c1e8ab766",
+            "player": "Joel Embiid",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "0.5",
+            "over": {
+              "optionId": "5fdc2a5a-c95c-45a8-bed1-05b19ef1f117",
+              "multiplier": "0.74",
+              "americanPrice": "-218"
+            },
+            "under": {
+              "optionId": "ccdc8e96-7201-4fc4-9487-75a976f32f5f",
+              "multiplier": "1.21",
+              "americanPrice": "+174"
+            }
+          }
+        ],
+        "Combo Picks": [
+          {
+            "appearanceId": "9a600b58-e19e-4d35-8b58-bd733b635e30",
+            "overUnderLineId": "270b86a3-655c-4eb4-b637-6d797a799bc1",
+            "player": "Darius Acuff Jr.",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "34.5",
+            "over": {
+              "optionId": "15e56691-ba72-4a6e-97a1-628404bcf2e8",
+              "multiplier": "1.0",
+              "americanPrice": "-110"
+            },
+            "under": {
+              "optionId": "04d8d6ae-53f6-4215-b519-da135bbde29c",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            }
+          },
+          {
+            "appearanceId": "7e28dd91-1efe-4aa0-aebb-a8fec0f96b20",
+            "overUnderLineId": "59882660-0898-4544-aafe-9894b986a833",
+            "player": "Tyrese Maxey",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "35.5",
+            "over": {
+              "optionId": "21f22d46-6fff-4cee-94bc-e0854f4d53df",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            },
+            "under": {
+              "optionId": "3b6d5679-675a-482a-8e78-28e4be2fba18",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            }
+          },
+          {
+            "appearanceId": "ef4e391f-59d0-403e-ad40-94c063cc923b",
+            "overUnderLineId": "ea946644-6ae5-4a82-85fc-0b520f0c7c5f",
+            "player": "LeBron James",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "29.5",
+            "over": {
+              "optionId": "0b8856d7-050a-4db8-a56b-b1c955fa2ba2",
+              "multiplier": "1.0",
+              "americanPrice": "-108"
+            },
+            "under": {
+              "optionId": "720c6265-8adb-425e-aefc-f7d21aa85a7b",
+              "multiplier": "1.0",
+              "americanPrice": "-114"
+            }
+          },
+          {
+            "appearanceId": "9a600b58-e19e-4d35-8b58-bd733b635e30",
+            "overUnderLineId": "9d1a860c-b162-4b4c-8490-c538be722f26",
+            "player": "Darius Acuff Jr.",
+            "statDisplay": "Points + Assists",
+            "lineValue": "31.5",
+            "over": {
+              "optionId": "008bf51c-143d-4ec1-8ee4-e06d0af82363",
+              "multiplier": "1.0",
+              "americanPrice": "-105"
+            },
+            "under": {
+              "optionId": "472b0a3a-c6b7-4760-aca9-68607c9c7c4e",
+              "multiplier": "1.0",
+              "americanPrice": "-118"
+            }
+          },
+          {
+            "appearanceId": "e70be570-2610-425e-b2a9-fb56205fd552",
+            "overUnderLineId": "d0560b58-b716-4f4b-bccd-00594f976f71",
+            "player": "Jaylen Brown",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "29.5",
+            "over": {
+              "optionId": "ca0297af-83b5-4087-8091-05f60a1616b0",
+              "multiplier": "1.0",
+              "americanPrice": "-110"
+            },
+            "under": {
+              "optionId": "3ed0bb7d-f1a1-40f3-a9aa-4fec0d54d1e7",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            }
+          },
+          {
+            "appearanceId": "3849565f-038a-45f9-98f3-ab8061563f6d",
+            "overUnderLineId": "9472c253-54f8-4b0d-bf36-f9afb93e1380",
+            "player": "Zach LaVine",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "24.5",
+            "over": {
+              "optionId": "8e201255-f32f-4102-b47b-d73129b305d5",
+              "multiplier": "1.0",
+              "americanPrice": "-103"
+            },
+            "under": {
+              "optionId": "d182dae6-512b-4309-b021-71d4255be26d",
+              "multiplier": "1.0",
+              "americanPrice": "-121"
+            }
+          },
+          {
+            "appearanceId": "681928a0-4622-409f-84b0-ab2517bc928a",
+            "overUnderLineId": "96061636-1a84-4597-bcf5-e38a95fb12c7",
+            "player": "Domantas Sabonis",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "30.5",
+            "over": {
+              "optionId": "451e4c7d-290a-44e1-919b-47c18b4fbf04",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            },
+            "under": {
+              "optionId": "61d519ee-09ee-4ade-a7f3-bea4f63dbed1",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            }
+          }
+        ],
+        "Rebounds": [
+          {
+            "appearanceId": "681928a0-4622-409f-84b0-ab2517bc928a",
+            "overUnderLineId": "cbe266d0-d8a2-463c-a466-b95af692feef",
+            "player": "Domantas Sabonis",
+            "statDisplay": "Rebounds",
+            "lineValue": "11.5",
+            "over": {
+              "optionId": "dd349926-366d-44a9-bdb6-1a58c415a2ad",
+              "multiplier": "1.0",
+              "americanPrice": "-121"
+            },
+            "under": {
+              "optionId": "c02a6333-dca7-4a0a-b847-6e600581b879",
+              "multiplier": "1.0",
+              "americanPrice": "-102"
+            }
+          },
+          {
+            "appearanceId": "9a600b58-e19e-4d35-8b58-bd733b635e30",
+            "overUnderLineId": "6532e116-1c7f-4fa7-b441-fb81d8b7965c",
+            "player": "Darius Acuff Jr.",
+            "statDisplay": "Rebounds",
+            "lineValue": "3.5",
+            "over": {
+              "optionId": "57524068-bb7b-4f04-9523-1c47066d287c",
+              "multiplier": "1.11",
+              "americanPrice": "+125"
+            },
+            "under": {
+              "optionId": "4f483f3a-0629-40f1-9513-65fe632c59b3",
+              "multiplier": "0.83",
+              "americanPrice": "-154"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "gameId": 212342,
+      "eventName": "SA @ MEM",
+      "fullTitle": "San Antonio Spurs @ Memphis Grizzlies",
+      "startsAt": "Tue 08:00pm",
+      "markets": {
+        "Rebounds": [
+          {
+            "appearanceId": "e79a6361-4997-415d-9c42-1a37820bfd12",
+            "overUnderLineId": "5269d001-7c99-4ea5-bc74-053898f2cf38",
+            "player": "Victor Wembanyama",
+            "statDisplay": "Rebounds",
+            "lineValue": "11.5",
+            "over": {
+              "optionId": "d90469b3-7fed-4765-a84a-810224b61fb4",
+              "multiplier": "1.08",
+              "americanPrice": "+109"
+            },
+            "under": {
+              "optionId": "78592367-2216-499a-9bb0-494f62ea9c5a",
+              "multiplier": "0.89",
+              "americanPrice": "-134"
+            }
+          },
+          {
+            "appearanceId": "a550615f-a33a-418e-b12f-dfa065165876",
+            "overUnderLineId": "b2068920-0ebf-4666-9aea-fdbe7971252e",
+            "player": "Tobias Harris",
+            "statDisplay": "Rebounds",
+            "lineValue": "4.5",
+            "over": {
+              "optionId": "58ae6b49-0587-4036-8151-8c22f3c0eb95",
+              "multiplier": "0.84",
+              "americanPrice": "-150"
+            },
+            "under": {
+              "optionId": "3aa02763-9049-4949-946b-490d21c19e84",
+              "multiplier": "1.11",
+              "americanPrice": "+118"
+            }
+          },
+          {
+            "appearanceId": "768c97d5-134e-41f5-8aa0-641da5e14ea4",
+            "overUnderLineId": "26688eba-ccb9-4b75-a54f-9eb193f750bf",
+            "player": "Stephon Castle",
+            "statDisplay": "Rebounds",
+            "lineValue": "4.5",
+            "over": {
+              "optionId": "3fbf31a9-0f4b-4156-8b22-967ba376579a",
+              "multiplier": "0.87",
+              "americanPrice": "-137"
+            },
+            "under": {
+              "optionId": "33357606-79ad-43fd-8a3f-0e4f3f9338b0",
+              "multiplier": "1.08",
+              "americanPrice": "+112"
+            }
+          },
+          {
+            "appearanceId": "79b00d3e-79bc-433f-a0b4-8b556d811bfd",
+            "overUnderLineId": "baa23d94-40fb-4657-82f1-6c09b6c2089a",
+            "player": "Cedric Coward",
+            "statDisplay": "Rebounds",
+            "lineValue": "7.5",
+            "over": {
+              "optionId": "e155c66b-6e04-4a92-b036-4478ac0b0cc9",
+              "multiplier": "1.05",
+              "americanPrice": "+101"
+            },
+            "under": {
+              "optionId": "96f85bdf-20f9-47b3-96ed-5e8dd02b8587",
+              "multiplier": "0.94",
+              "americanPrice": "-124"
+            }
+          }
+        ],
+        "Points": [
+          {
+            "appearanceId": "e79a6361-4997-415d-9c42-1a37820bfd12",
+            "overUnderLineId": "b6e5b509-8afb-4e2d-856b-2e78999270a7",
+            "player": "Victor Wembanyama",
+            "statDisplay": "Points",
+            "lineValue": "29.5",
+            "over": {
+              "optionId": "28c2ae30-dd03-4010-b2f3-dfd6b5ea20c6",
+              "multiplier": "1.0",
+              "americanPrice": "-110"
+            },
+            "under": {
+              "optionId": "7c875789-ee54-4678-aada-144a349d0d4c",
+              "multiplier": "1.0",
+              "americanPrice": "-112"
+            }
+          },
+          {
+            "appearanceId": "79b00d3e-79bc-433f-a0b4-8b556d811bfd",
+            "overUnderLineId": "ec99bd26-9114-435b-b1bd-fcda5553a9bd",
+            "player": "Cedric Coward",
+            "statDisplay": "Points",
+            "lineValue": "17.5",
+            "over": {
+              "optionId": "74bbfe82-c522-4a07-8e3f-bb6fc281cb4c",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            },
+            "under": {
+              "optionId": "be347a9c-2676-488d-9775-820297fcb71e",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            }
+          },
+          {
+            "appearanceId": "dc1682e2-c5ec-4479-b857-a3f3b8fbc65a",
+            "overUnderLineId": "17f84819-fc93-452f-8c67-f53bea37c71e",
+            "player": "Dylan Harper",
+            "statDisplay": "Points",
+            "lineValue": "19.5",
+            "over": {
+              "optionId": "65c90407-344c-4ad3-938a-505dab9a171d",
+              "multiplier": "1.0",
+              "americanPrice": "-120"
+            },
+            "under": {
+              "optionId": "ba365946-00cb-4acf-b89a-d333cf62b742",
+              "multiplier": "1.0",
+              "americanPrice": "-104"
+            }
+          },
+          {
+            "appearanceId": "768c97d5-134e-41f5-8aa0-641da5e14ea4",
+            "overUnderLineId": "441c833b-0c96-4785-a9df-dca90fdfecb2",
+            "player": "Stephon Castle",
+            "statDisplay": "Points",
+            "lineValue": "16.5",
+            "over": {
+              "optionId": "1ef35bd4-996d-4d4d-98cf-0c53c3820c12",
+              "multiplier": "1.0",
+              "americanPrice": "-115"
+            },
+            "under": {
+              "optionId": "34ffd085-3e63-45c6-bcb3-0781a7c620fc",
+              "multiplier": "1.0",
+              "americanPrice": "-107"
+            }
+          },
+          {
+            "appearanceId": "9fa0bbaa-c132-4e77-873a-67a59d3403b4",
+            "overUnderLineId": "0039ac20-01b7-4b5d-a7c9-07f2eb2560c6",
+            "player": "Cam Spencer",
+            "statDisplay": "Points",
+            "lineValue": "14.5",
+            "over": {
+              "optionId": "d9ef3fe2-c10c-4f1c-8d23-1e2ac992d233",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            },
+            "under": {
+              "optionId": "83ed39ef-b280-4b0c-a62c-989faf5c066d",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            }
+          }
+        ],
+        "Combo Picks": [
+          {
+            "appearanceId": "e79a6361-4997-415d-9c42-1a37820bfd12",
+            "overUnderLineId": "677b5062-b76c-46f3-8b3a-c83fdee01694",
+            "player": "Victor Wembanyama",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "44.5",
+            "over": {
+              "optionId": "9a950f23-62b3-4885-b9db-66d5887158ae",
+              "multiplier": "1.0",
+              "americanPrice": "-115"
+            },
+            "under": {
+              "optionId": "3d326f5d-4cbd-4d04-96ff-152970a2cf22",
+              "multiplier": "1.0",
+              "americanPrice": "-107"
+            }
+          },
+          {
+            "appearanceId": "dc1682e2-c5ec-4479-b857-a3f3b8fbc65a",
+            "overUnderLineId": "e942d2f2-f84e-4e28-a92c-6d739099a234",
+            "player": "Dylan Harper",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "30.5",
+            "over": {
+              "optionId": "ae1f803f-69cc-4097-9194-dcd3de9ddda9",
+              "multiplier": "1.0",
+              "americanPrice": "-120"
+            },
+            "under": {
+              "optionId": "162e46f3-096f-4895-9e0a-5e44937d2e2e",
+              "multiplier": "1.0",
+              "americanPrice": "-104"
+            }
+          },
+          {
+            "appearanceId": "79b00d3e-79bc-433f-a0b4-8b556d811bfd",
+            "overUnderLineId": "77ad9a31-7c3d-4c8f-9b89-0d4952b3db95",
+            "player": "Cedric Coward",
+            "statDisplay": "Pts + Rebs + Asts",
+            "lineValue": "27.5",
+            "over": {
+              "optionId": "6b4b99ee-5cf8-4cae-afa5-40a8001b0fa2",
+              "multiplier": "1.0",
+              "americanPrice": "-120"
+            },
+            "under": {
+              "optionId": "e37b5fd9-584d-4e9c-82cb-2abb09427946",
+              "multiplier": "1.0",
+              "americanPrice": "-103"
+            }
+          },
+          {
+            "appearanceId": "e79a6361-4997-415d-9c42-1a37820bfd12",
+            "overUnderLineId": "809554b0-82ee-4017-ad61-f91cced36f60",
+            "player": "Victor Wembanyama",
+            "statDisplay": "Points + Rebounds",
+            "lineValue": "41.5",
+            "over": {
+              "optionId": "dd4f63c0-2f79-455b-ad36-2b1f75a43357",
+              "multiplier": "1.0",
+              "americanPrice": "-113"
+            },
+            "under": {
+              "optionId": "232d7689-3fb0-4612-9f4d-87eebb36b440",
+              "multiplier": "1.0",
+              "americanPrice": "-109"
+            }
+          }
+        ],
+        "To Record a Double Double": [
+          {
+            "appearanceId": "e79a6361-4997-415d-9c42-1a37820bfd12",
+            "overUnderLineId": "6aa8b5e0-43f7-49a8-88ac-c5eed050179e",
+            "player": "Victor Wembanyama",
+            "statDisplay": "To Record a Double Double",
+            "lineValue": "0.5",
+            "over": {
+              "optionId": "4f40bb1c-5ec8-4f48-9f1e-6b81d46e314d",
+              "multiplier": "0.7",
+              "americanPrice": "-271"
+            },
+            "under": null
+          }
+        ],
+        "3-Pointers Made": [
+          {
+            "appearanceId": "768c97d5-134e-41f5-8aa0-641da5e14ea4",
+            "overUnderLineId": "f0fb3ce3-7260-487a-bf5b-9daa0cd5d7b3",
+            "player": "Stephon Castle",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "1.5",
+            "over": {
+              "optionId": "be171d0a-3e72-48ef-9eb0-2ef408c2299b",
+              "multiplier": "0.81",
+              "americanPrice": "-170"
+            },
+            "under": {
+              "optionId": "5bd9d478-68d8-4c41-994a-ab21e2972708",
+              "multiplier": "1.03",
+              "americanPrice": "+137"
+            }
+          },
+          {
+            "appearanceId": "e79a6361-4997-415d-9c42-1a37820bfd12",
+            "overUnderLineId": "b0605949-5f92-42e2-b8e6-77eb5c7ce914",
+            "player": "Victor Wembanyama",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "1.5",
+            "over": {
+              "optionId": "78d307c5-4bed-41dc-8772-dfad65d8d151",
+              "multiplier": "0.8",
+              "americanPrice": "-173"
+            },
+            "under": {
+              "optionId": "c09fb37c-8ab5-406c-869f-c819fb2da477",
+              "multiplier": "1.05",
+              "americanPrice": "+139"
+            }
+          },
+          {
+            "appearanceId": "5b34ccf8-4183-4f55-8b2e-55c30d6ed8a9",
+            "overUnderLineId": "c0a77e36-7899-4776-ba7b-83030b88e37e",
+            "player": "Julian Champagnie",
+            "statDisplay": "3-Pointers Made",
+            "lineValue": "2.5",
+            "over": {
+              "optionId": "0dd6ddc4-066c-4a68-b1cf-f13dc2bd87b3",
+              "multiplier": "1.0",
+              "americanPrice": "-113"
+            },
+            "under": {
+              "optionId": "1ab86099-da6d-4f24-976f-be693c807292",
+              "multiplier": "1.0",
+              "americanPrice": "-109"
+            }
+          }
+        ],
+        "Assists": [
+          {
+            "appearanceId": "dc1682e2-c5ec-4479-b857-a3f3b8fbc65a",
+            "overUnderLineId": "de0c4b1b-50c1-48f5-85d5-2a590736582f",
+            "player": "Dylan Harper",
+            "statDisplay": "Assists",
+            "lineValue": "5.5",
+            "over": {
+              "optionId": "2f921d36-3b5a-4d0b-b3a3-d00d0e9b6b23",
+              "multiplier": "1.1",
+              "americanPrice": "+116"
+            },
+            "under": {
+              "optionId": "21ba2058-974c-4302-8f44-a8460cc55504",
+              "multiplier": "0.86",
+              "americanPrice": "-143"
+            }
+          },
+          {
+            "appearanceId": "768c97d5-134e-41f5-8aa0-641da5e14ea4",
+            "overUnderLineId": "f493214c-d338-462e-b3d7-ae87ce97cb78",
+            "player": "Stephon Castle",
+            "statDisplay": "Assists",
+            "lineValue": "6.5",
+            "over": {
+              "optionId": "9f43b7c9-ad39-48b7-b3de-30e10e9081c8",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            },
+            "under": {
+              "optionId": "bc802d14-28b2-4518-80e4-6c83cafc1cd0",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            }
+          },
+          {
+            "appearanceId": "e79a6361-4997-415d-9c42-1a37820bfd12",
+            "overUnderLineId": "5bff4d2f-27eb-471c-b4c1-1dcd3cde3992",
+            "player": "Victor Wembanyama",
+            "statDisplay": "Assists",
+            "lineValue": "2.5",
+            "over": {
+              "optionId": "37324270-bf12-42a9-ac78-cbbd2863524a",
+              "multiplier": "1.04",
+              "americanPrice": "+102"
+            },
+            "under": {
+              "optionId": "674499bc-4023-4727-842e-9da2f213f9b3",
+              "multiplier": "0.91",
+              "americanPrice": "-125"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "updatedAt": 1798569991443,
+  "stale": null
+}
