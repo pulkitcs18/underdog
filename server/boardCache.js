@@ -1,4 +1,3 @@
-const { getUnderdogPage } = require('./browser');
 const { fetchRawBoard, normalizeBoard } = require('./board');
 
 const REFRESH_INTERVAL_MS = 1500;
@@ -13,8 +12,7 @@ async function refreshOnce() {
   if (refreshing) return; // never let two refreshes overlap
   refreshing = true;
   try {
-    const page = await getUnderdogPage();
-    const raw = await fetchRawBoard(page);
+    const raw = await fetchRawBoard();
     cachedBoard = normalizeBoard(raw);
     lastError = null;
     lastUpdatedAt = Date.now();

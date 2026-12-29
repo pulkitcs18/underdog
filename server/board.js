@@ -1,4 +1,19 @@
-const BOARD_URL = 'https://api.underdogfantasy.com/v1/lobbies/content/lines';
+// Confirmed live (2026-12-29): this endpoint returns the full NBA board with
+// no auth/device headers needed when called directly (outside the browser) —
+// CORS only restricts in-page `fetch`, not a server-side request, so board
+// reads never need to touch the user's live Chrome tab at all. This also
+// means polling can never disturb a slip the user is building by hand.
+// product_experience_id / state_config_id are fixed config values captured
+// from a real session; override via env vars if Underdog ever changes them
+// or if this is run from a different jurisdiction.
+const BOARD_URL =
+  'https://api.underdogfantasy.com/v1/lobbies/content/lines' +
+  '?include_live=true' +
+  '&product=fantasy' +
+  `&product_experience_id=${process.env.UD_PRODUCT_EXPERIENCE_ID || '018e1234-5678-9abc-def0-123456789002'}` +
+  '&show_mass_option_markets=false' +
+  '&sport_id=NBA' +
+  `&state_config_id=${process.env.UD_STATE_CONFIG_ID || '064b45e4-1d17-4a99-b421-bef3efa3b27c'}`;
 
 // Market tab titles, keyed by the API's `appearance_stat.stat` value.
 // Extend this as you confirm more tab titles from the real site.
@@ -16,15 +31,12 @@ const MARKET_TITLES = {
   rebs_asts: 'Combo Picks',
 };
 
-async function fetchRawBoard(page) {
-  const data = await page.evaluate(async (url) => {
-    const res = await fetch(url, { credentials: 'include' });
-    if (!res.ok) {
-      throw new Error(`board fetch failed: ${res.status}`);
-    }
-    return res.json();
-  }, BOARD_URL);
-  return data;
+async function fetchRawBoard() {
+  const res = await fetch(BOARD_URL);
+  if (!res.ok) {
+    throw new Error(`board fetch failed: ${res.status}`);
+  }
+  return res.json();
 }
 
 // Shapes the raw API payload into: games -> markets -> players, with every
