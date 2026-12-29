@@ -1,21 +1,20 @@
 const express = require('express');
 const path = require('path');
 const { getUnderdogPage } = require('./browser');
-const { fetchRawBoard, normalizeBoard } = require('./board');
 const { placeBet } = require('./automation');
+const { startPolling, getBoard, REFRESH_INTERVAL_MS } = require('./boardCache');
 
 const app = express();
 app.use(express.json());
 app.use(express.static(path.join(__dirname, '..', 'public')));
 
-app.get('/api/board', async (_req, res) => {
-  try {
-    const page = await getUnderdogPage();
-    const raw = await fetchRawBoard(page);
-    res.json(normalizeBoard(raw));
-  } catch (err) {
-    res.status(500).json({ error: err.message });
+app.get('/api/board', (_req, res) => {
+  const { board, error, updatedAt } = getBoard();
+  if (!board) {
+    // Nothing fetched successfully yet (e.g. Chrome debug tab not open).
+    return res.status(503).json({ error: error || 'Board not ready yet.' });
   }
+  res.json({ ...board, updatedAt, stale: error ? error : null });
 });
 
 app.post('/api/bet', async (req, res) => {
@@ -36,4 +35,7 @@ const PORT = process.env.PORT || 4100;
 app.listen(PORT, '0.0.0.0', () => {
   console.log(`Underdog Autoslip server listening on http://0.0.0.0:${PORT}`);
   console.log(`Connecting to Chrome debug port at ${process.env.CDP_URL || 'http://localhost:9222'}`);
+  console.log(`Polling the board every ${REFRESH_INTERVAL_MS}ms once a Chrome tab is found.`);
 });
+
+startPolling();
