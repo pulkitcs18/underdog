@@ -136,6 +136,7 @@ async function fireBet(game, row, option, buttonsToDisable) {
         eventName: game.eventName,
         marketTitle: activeMarket,
         optionId: option.optionId,
+        expectedMultiplier: option.multiplier,
       }),
     });
     const data = await res.json();

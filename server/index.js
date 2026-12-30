@@ -18,7 +18,7 @@ app.get('/api/board', (_req, res) => {
 });
 
 app.post('/api/bet', async (req, res) => {
-  const { eventName, marketTitle, optionId } = req.body || {};
+  const { eventName, marketTitle, optionId, expectedMultiplier } = req.body || {};
   if (!eventName || !marketTitle || !optionId) {
     return res.status(400).json({ error: 'eventName, marketTitle and optionId are required' });
   }
@@ -26,7 +26,7 @@ app.post('/api/bet', async (req, res) => {
   const ts = () => new Date().toISOString();
   try {
     const page = await getUnderdogPage();
-    await placeBet(page, { eventName, marketTitle, optionId });
+    await placeBet(page, { eventName, marketTitle, optionId, expectedMultiplier });
     const ms = Date.now() - startedAt;
     console.log(`[bet] OK ${ts()} (${ms}ms) ${eventName} | ${marketTitle} | option ${optionId}`);
     res.json({ ok: true, tookMs: ms });

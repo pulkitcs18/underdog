@@ -40,9 +40,28 @@ async function clickMarketTab(page, marketTitle) {
   await tab.first().click({ timeout: 10000 });
 }
 
-async function clickOption(page, optionId) {
+// A line's VALUE changing (e.g. 19.5 -> 24.5) issues a brand-new option id,
+// so a stale tap just fails to find the button at all — safe by construction.
+// But the odds/multiplier on an EXISTING option id can apparently still
+// update in place (confirmed live: a bet went through after odds had moved).
+// So before clicking, read what the button actually displays right now and
+// compare it to what the board showed when the user tapped — if it
+// changed, abort instead of submitting at a different price than seen.
+async function clickOption(page, optionId, expectedMultiplier) {
   const button = page.locator(`[data-testid="option-${optionId}"]`);
   await button.first().scrollIntoViewIfNeeded();
+
+  if (expectedMultiplier) {
+    const text = (await button.first().textContent()) || '';
+    const match = text.match(/(\d+(?:\.\d+)?)x/i);
+    const currentMultiplier = match ? match[1] : null;
+    if (currentMultiplier && currentMultiplier !== String(expectedMultiplier)) {
+      throw new Error(
+        `Odds changed before the click landed (was ${expectedMultiplier}x, now ${currentMultiplier}x) — bet not placed, please retap.`
+      );
+    }
+  }
+
   await button.first().click({ timeout: 10000 });
 }
 
@@ -57,11 +76,11 @@ async function clickSubmit(page) {
  * The caller supplies optionId straight from the board data polled moments
  * earlier, so there is no text/fuzzy matching on the bet itself.
  */
-async function placeBet(page, { eventName, marketTitle, optionId }) {
+async function placeBet(page, { eventName, marketTitle, optionId, expectedMultiplier }) {
   await clickSportTab(page);
   await clickGamePill(page, eventName);
   await clickMarketTab(page, marketTitle);
-  await clickOption(page, optionId);
+  await clickOption(page, optionId, expectedMultiplier);
   await clickSubmit(page);
 }
 
