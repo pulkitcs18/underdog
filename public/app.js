@@ -137,7 +137,8 @@ async function fireBet(game, row, option, buttonsToDisable) {
     });
     const data = await res.json();
     if (!res.ok || !data.ok) throw new Error(data.error || 'bet failed');
-    showToast(`Submitted: ${row.player} ${row.statDisplay} ${row.lineValue}`, false);
+    const secs = data.tookMs ? ` (${(data.tookMs / 1000).toFixed(1)}s)` : '';
+    showToast(`Submitted: ${row.player} ${row.statDisplay} ${row.lineValue}${secs}`, false);
   } catch (err) {
     showToast(`Failed: ${err.message}`, true);
   } finally {
