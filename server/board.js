@@ -69,22 +69,32 @@ const MARKET_TITLES = {
   rebs_asts: 'Combo Picks',
 };
 
+// Confirmed live (2026-12-30): a fully sequential cycle (12 requests, one at
+// a time) took ~4.5s end to end, and fast-moving markets (Combo Picks
+// especially) can reissue an option's odds inside that window — exactly the
+// staleness the odds-check in automation.js now guards against. Batching a
+// few requests at a time cuts total cycle time substantially while still
+// never bursting all 12 at once against Underdog's own API.
+const CONCURRENCY = 4;
+
 async function fetchRawBoard() {
   const merged = { games: {}, over_under_lines: {}, players: {}, teams: {} };
 
-  // Sequential, not parallel: 12 requests per cycle either way, but pacing
-  // them avoids a 12-wide burst against Underdog's own API every cycle.
-  for (const { filterId } of MARKET_FILTERS) {
-    try {
-      const res = await fetch(filterLinesUrl(filterId));
-      if (!res.ok) continue; // skip this one market for this cycle, keep the rest
-      const data = await res.json();
+  for (let i = 0; i < MARKET_FILTERS.length; i += CONCURRENCY) {
+    const batch = MARKET_FILTERS.slice(i, i + CONCURRENCY);
+    const results = await Promise.all(
+      batch.map(({ filterId }) =>
+        fetch(filterLinesUrl(filterId))
+          .then((res) => (res.ok ? res.json() : null))
+          .catch(() => null)
+      )
+    );
+    for (const data of results) {
+      if (!data) continue; // skip this one market for this cycle, keep the rest
       Object.assign(merged.over_under_lines, data.over_under_lines || {});
       Object.assign(merged.players, data.players || {});
       Object.assign(merged.teams, data.teams || {});
       if (data.games) Object.assign(merged.games, data.games);
-    } catch {
-      // network blip on one market — keep going, don't fail the whole poll
     }
   }
 

@@ -35,9 +35,29 @@ async function clickGamePill(page, eventName) {
   await pill.first().click({ timeout: 10000 });
 }
 
+// Being on the right game's own match_id already (checked via the URL) means
+// the sport-tab/game-pill navigation can be skipped entirely — this is the
+// common case of tapping several players in the same open game in a row,
+// and skipping two full navigation steps meaningfully cuts click-to-submit
+// latency, which matters since every second is a chance for the odds/line
+// to move under a fast-updating market like Combo Picks.
+function alreadyOnGame(page, matchId) {
+  if (!matchId) return false;
+  return page.url().includes(`match_id=${matchId}`);
+}
+
+// Confirmed live (2026-12-30): a tab's class list contains "inactive__"
+// when not selected, and "active__" (without "inactive__") when it is —
+// checked for "inactive__" first since that substring also contains "active".
+function isTabActive(classes) {
+  return !!classes && !classes.includes('inactive__') && classes.includes('active__');
+}
+
 async function clickMarketTab(page, marketTitle) {
-  const tab = page.locator(`button[data-testid="button"][title="${marketTitle}"]`);
-  await tab.first().click({ timeout: 10000 });
+  const tab = page.locator(`button[data-testid="button"][title="${marketTitle}"]`).first();
+  const classes = await tab.getAttribute('class').catch(() => null);
+  if (isTabActive(classes)) return; // already on this market tab — skip the click
+  await tab.click({ timeout: 10000 });
 }
 
 // A line's VALUE changing (e.g. 19.5 -> 24.5) issues a brand-new option id,
@@ -49,7 +69,10 @@ async function clickMarketTab(page, marketTitle) {
 // changed, abort instead of submitting at a different price than seen.
 async function clickOption(page, optionId, expectedMultiplier) {
   const button = page.locator(`[data-testid="option-${optionId}"]`);
-  await button.first().scrollIntoViewIfNeeded();
+  // Playwright's default actionability timeout here is 30s, not 10s — a
+  // stale/removed option (very common on fast-moving combo lines) would
+  // otherwise take 30s to fail instead of failing fast so the user can retap.
+  await button.first().scrollIntoViewIfNeeded({ timeout: 8000 });
 
   if (expectedMultiplier) {
     const text = (await button.first().textContent()) || '';
@@ -76,12 +99,23 @@ async function clickSubmit(page) {
  * The caller supplies optionId straight from the board data polled moments
  * earlier, so there is no text/fuzzy matching on the bet itself.
  */
-async function placeBet(page, { eventName, marketTitle, optionId, expectedMultiplier }) {
-  await clickSportTab(page);
-  await clickGamePill(page, eventName);
+async function placeBet(page, { eventName, marketTitle, optionId, expectedMultiplier, matchId }) {
+  if (!alreadyOnGame(page, matchId)) {
+    await clickSportTab(page);
+    await clickGamePill(page, eventName);
+  }
   await clickMarketTab(page, marketTitle);
   await clickOption(page, optionId, expectedMultiplier);
   await clickSubmit(page);
 }
 
-module.exports = { placeBet, clickSportTab, clickGamePill, clickMarketTab, clickOption, clickSubmit };
+module.exports = {
+  placeBet,
+  clickSportTab,
+  clickGamePill,
+  clickMarketTab,
+  clickOption,
+  clickSubmit,
+  isTabActive,
+  alreadyOnGame,
+};

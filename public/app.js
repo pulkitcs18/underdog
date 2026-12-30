@@ -134,6 +134,7 @@ async function fireBet(game, row, option, buttonsToDisable) {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         eventName: game.eventName,
+        matchId: game.gameId,
         marketTitle: activeMarket,
         optionId: option.optionId,
         expectedMultiplier: option.multiplier,
