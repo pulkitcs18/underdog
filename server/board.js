@@ -116,6 +116,10 @@ function normalizeBoard(raw) {
         eventName: game.abbreviated_title, // exact text shown on the game-pill button
         fullTitle: game.full_team_names_title,
         startsAt: game.match_progress || null,
+        status: game.status || null, // e.g. "scheduled", "scoring", "final"
+        scoreboardText: game.scoreboard_text || null, // e.g. "LA 77 - IND 61"
+        homeScore: game.home_team_score ?? null,
+        awayScore: game.away_team_score ?? null,
         markets: new Map(),
       });
     }
